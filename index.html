@@ -1,14 +1,16 @@
 <!DOCTYPE html>
-<html lang="zh-Hant"><head>
+<html lang="zh-Hant" translate="no">
+<head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="google" content="notranslate">
   <title>陸軍步兵訓練指揮部 士官長正規班「兵科準則」線上刷題</title>
   <!-- 載入 Tailwind CSS -->
   <script src="https://cdn.tailwindcss.com"></script>
   <!-- 載入 Google Fonts: Inter 與 Noto Sans TC -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;600;700;800&amp;family=Noto+Sans+TC:wght@400;500;700;900&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;600;700;800&family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet">
   <script>
     tailwind.config = {
       theme: {
@@ -51,6 +53,15 @@
       background-image: radial-gradient(#d7d2c3 0.75px, transparent 0.75px);
       background-size: 20px 20px;
     }
+    /* 隱藏數字輸入框預設上下箭頭，保持戰術介面俐落 */
+    input[type=number]::-webkit-inner-spin-button,
+    input[type=number]::-webkit-outer-spin-button {
+      -webkit-appearance: none;
+      margin: 0;
+    }
+    input[type=number] {
+      -moz-appearance: textfield;
+    }
     /* 自訂捲軸樣式 */
     ::-webkit-scrollbar {
       width: 8px;
@@ -67,15 +78,16 @@
       background: #5e764d;
     }
   </style>
-<style>*, ::before, ::after{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }::backdrop{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }/* ! tailwindcss v3.4.17 | MIT License | https://tailwindcss.com */*,::after,::before{box-sizing:border-box;border-width:0;border-style:solid;border-color:#e5e7eb}::after,::before{--tw-content:''}:host,html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;tab-size:4;font-family:"Inter", "Noto Sans TC", sans-serif;font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,pre,samp{font-family:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;font-feature-settings:normal;font-variation-settings:normal;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-feature-settings:inherit;font-variation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,input:where([type=button]),input:where([type=reset]),input:where([type=submit]){-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dd,dl,figure,h1,h2,h3,h4,h5,h6,hr,p,pre{margin:0}fieldset{margin:0;padding:0}legend{padding:0}menu,ol,ul{list-style:none;margin:0;padding:0}dialog{padding:0}textarea{resize:vertical}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}[role=button],button{cursor:pointer}:disabled{cursor:default}audio,canvas,embed,iframe,img,object,svg,video{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]:where(:not([hidden=until-found])){display:none}.fixed{position:fixed}.sticky{position:sticky}.inset-0{inset:0px}.bottom-5{bottom:1.25rem}.bottom-6{bottom:1.5rem}.left-1\/2{left:50%}.right-5{right:1.25rem}.top-0{top:0px}.z-30{z-index:30}.z-40{z-index:40}.z-50{z-index:50}.mx-auto{margin-left:auto;margin-right:auto}.my-auto{margin-top:auto;margin-bottom:auto}.mb-3{margin-bottom:0.75rem}.mb-6{margin-bottom:1.5rem}.mt-0\.5{margin-top:0.125rem}.mt-1{margin-top:0.25rem}.mt-2\.5{margin-top:0.625rem}.mt-6{margin-top:1.5rem}.mb-4{margin-bottom:1rem}.block{display:block}.inline-block{display:inline-block}.flex{display:flex}.inline-flex{display:inline-flex}.grid{display:grid}.hidden{display:none}.h-1\.5{height:0.375rem}.h-10{height:2.5rem}.h-11{height:2.75rem}.h-3{height:0.75rem}.h-3\.5{height:0.875rem}.h-4{height:1rem}.h-5{height:1.25rem}.h-6{height:1.5rem}.h-7{height:1.75rem}.h-9{height:2.25rem}.h-full{height:100%}.h-8{height:2rem}.max-h-56{max-height:14rem}.min-h-screen{min-height:100vh}.w-10{width:2.5rem}.w-11{width:2.75rem}.w-2{width:0.5rem}.w-3{width:0.75rem}.w-3\.5{width:0.875rem}.w-4{width:1rem}.w-5{width:1.25rem}.w-6{width:1.5rem}.w-7{width:1.75rem}.w-9{width:2.25rem}.w-full{width:100%}.w-px{width:1px}.min-w-0{min-width:0px}.min-w-\[90px\]{min-width:90px}.max-w-5xl{max-width:64rem}.max-w-lg{max-width:32rem}.max-w-md{max-width:28rem}.flex-1{flex:1 1 0%}.shrink-0{flex-shrink:0}.-translate-x-1\/2{--tw-translate-x:-50%;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.cursor-pointer{cursor:pointer}.select-all{-webkit-user-select:all;user-select:all}.grid-cols-1{grid-template-columns:repeat(1, minmax(0, 1fr))}.grid-cols-3{grid-template-columns:repeat(3, minmax(0, 1fr))}.grid-cols-6{grid-template-columns:repeat(6, minmax(0, 1fr))}.flex-col{flex-direction:column}.flex-wrap{flex-wrap:wrap}.items-start{align-items:flex-start}.items-center{align-items:center}.justify-end{justify-content:flex-end}.justify-center{justify-content:center}.justify-between{justify-content:space-between}.gap-1{gap:0.25rem}.gap-1\.5{gap:0.375rem}.gap-2{gap:0.5rem}.gap-2\.5{gap:0.625rem}.gap-3{gap:0.75rem}.gap-4{gap:1rem}.gap-6{gap:1.5rem}.space-y-2 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.5rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.5rem * var(--tw-space-y-reverse))}.space-y-2\.5 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.625rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.625rem * var(--tw-space-y-reverse))}.space-y-4 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1rem * var(--tw-space-y-reverse))}.space-y-5 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1.25rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1.25rem * var(--tw-space-y-reverse))}.space-y-6 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1.5rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1.5rem * var(--tw-space-y-reverse))}.self-start{align-self:flex-start}.overflow-hidden{overflow:hidden}.overflow-y-auto{overflow-y:auto}.truncate{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.whitespace-pre-line{white-space:pre-line}.rounded{border-radius:0.25rem}.rounded-2xl{border-radius:1rem}.rounded-full{border-radius:9999px}.rounded-lg{border-radius:0.5rem}.rounded-xl{border-radius:0.75rem}.border{border-width:1px}.border-2{border-width:2px}.border-b{border-bottom-width:1px}.border-b-2{border-bottom-width:2px}.border-b-4{border-bottom-width:4px}.border-t{border-top-width:1px}.border-emerald-500\/40{border-color:rgb(16 185 129 / 0.4)}.border-gold-500{--tw-border-opacity:1;border-color:rgb(197 155 39 / var(--tw-border-opacity, 1))}.border-gold-500\/40{border-color:rgb(197 155 39 / 0.4)}.border-gold-500\/50{border-color:rgb(197 155 39 / 0.5)}.border-gold-500\/60{border-color:rgb(197 155 39 / 0.6)}.border-gold-500\/70{border-color:rgb(197 155 39 / 0.7)}.border-gold-500\/80{border-color:rgb(197 155 39 / 0.8)}.border-olive-500{--tw-border-opacity:1;border-color:rgb(94 118 77 / var(--tw-border-opacity, 1))}.border-olive-600{--tw-border-opacity:1;border-color:rgb(74 94 60 / var(--tw-border-opacity, 1))}.border-olive-700{--tw-border-opacity:1;border-color:rgb(57 72 46 / var(--tw-border-opacity, 1))}.border-olive-700\/70{border-color:rgb(57 72 46 / 0.7)}.border-olive-700\/80{border-color:rgb(57 72 46 / 0.8)}.border-olive-800{--tw-border-opacity:1;border-color:rgb(43 54 35 / var(--tw-border-opacity, 1))}.border-olive-800\/20{border-color:rgb(43 54 35 / 0.2)}.border-olive-950{--tw-border-opacity:1;border-color:rgb(20 26 16 / var(--tw-border-opacity, 1))}.border-rose-500\/40{border-color:rgb(244 63 94 / 0.4)}.border-sand-200{--tw-border-opacity:1;border-color:rgb(232 229 220 / var(--tw-border-opacity, 1))}.border-sand-300{--tw-border-opacity:1;border-color:rgb(215 210 195 / var(--tw-border-opacity, 1))}.border-amber-400{--tw-border-opacity:1;border-color:rgb(251 191 36 / var(--tw-border-opacity, 1))}.bg-\[\#06C755\]{--tw-bg-opacity:1;background-color:rgb(6 199 85 / var(--tw-bg-opacity, 1))}.bg-black\/70{background-color:rgb(0 0 0 / 0.7)}.bg-emerald-600{--tw-bg-opacity:1;background-color:rgb(5 150 105 / var(--tw-bg-opacity, 1))}.bg-emerald-700{--tw-bg-opacity:1;background-color:rgb(4 120 87 / var(--tw-bg-opacity, 1))}.bg-gold-500{--tw-bg-opacity:1;background-color:rgb(197 155 39 / var(--tw-bg-opacity, 1))}.bg-gold-500\/20{background-color:rgb(197 155 39 / 0.2)}.bg-olive-700{--tw-bg-opacity:1;background-color:rgb(57 72 46 / var(--tw-bg-opacity, 1))}.bg-olive-800{--tw-bg-opacity:1;background-color:rgb(43 54 35 / var(--tw-bg-opacity, 1))}.bg-olive-900{--tw-bg-opacity:1;background-color:rgb(30 38 24 / var(--tw-bg-opacity, 1))}.bg-olive-950{--tw-bg-opacity:1;background-color:rgb(20 26 16 / var(--tw-bg-opacity, 1))}.bg-olive-950\/90{background-color:rgb(20 26 16 / 0.9)}.bg-rose-600{--tw-bg-opacity:1;background-color:rgb(225 29 72 / var(--tw-bg-opacity, 1))}.bg-sand-100{--tw-bg-opacity:1;background-color:rgb(244 243 238 / var(--tw-bg-opacity, 1))}.bg-sand-200{--tw-bg-opacity:1;background-color:rgb(232 229 220 / var(--tw-bg-opacity, 1))}.bg-sand-200\/70{background-color:rgb(232 229 220 / 0.7)}.bg-sand-50{--tw-bg-opacity:1;background-color:rgb(250 249 246 / var(--tw-bg-opacity, 1))}.bg-white{--tw-bg-opacity:1;background-color:rgb(255 255 255 / var(--tw-bg-opacity, 1))}.bg-amber-100{--tw-bg-opacity:1;background-color:rgb(254 243 199 / var(--tw-bg-opacity, 1))}.bg-gradient-to-r{background-image:linear-gradient(to right, var(--tw-gradient-stops))}.from-olive-500{--tw-gradient-from:#5e764d var(--tw-gradient-from-position);--tw-gradient-to:rgb(94 118 77 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.from-olive-900{--tw-gradient-from:#1e2618 var(--tw-gradient-from-position);--tw-gradient-to:rgb(30 38 24 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.via-gold-500{--tw-gradient-to:rgb(197 155 39 / 0)  var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), #c59b27 var(--tw-gradient-via-position), var(--tw-gradient-to)}.via-olive-800{--tw-gradient-to:rgb(43 54 35 / 0)  var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), #2b3623 var(--tw-gradient-via-position), var(--tw-gradient-to)}.to-gold-400{--tw-gradient-to:#dfb642 var(--tw-gradient-to-position)}.to-olive-900{--tw-gradient-to:#1e2618 var(--tw-gradient-to-position)}.p-1{padding:0.25rem}.p-1\.5{padding:0.375rem}.p-3{padding:0.75rem}.p-4{padding:1rem}.p-5{padding:1.25rem}.p-6{padding:1.5rem}.p-3\.5{padding:0.875rem}.px-1\.5{padding-left:0.375rem;padding-right:0.375rem}.px-2{padding-left:0.5rem;padding-right:0.5rem}.px-2\.5{padding-left:0.625rem;padding-right:0.625rem}.px-3{padding-left:0.75rem;padding-right:0.75rem}.px-3\.5{padding-left:0.875rem;padding-right:0.875rem}.px-4{padding-left:1rem;padding-right:1rem}.px-5{padding-left:1.25rem;padding-right:1.25rem}.px-8{padding-left:2rem;padding-right:2rem}.py-0\.5{padding-top:0.125rem;padding-bottom:0.125rem}.py-1{padding-top:0.25rem;padding-bottom:0.25rem}.py-1\.5{padding-top:0.375rem;padding-bottom:0.375rem}.py-2{padding-top:0.5rem;padding-bottom:0.5rem}.py-2\.5{padding-top:0.625rem;padding-bottom:0.625rem}.py-3{padding-top:0.75rem;padding-bottom:0.75rem}.py-3\.5{padding-top:0.875rem;padding-bottom:0.875rem}.py-4{padding-top:1rem;padding-bottom:1rem}.py-6{padding-top:1.5rem;padding-bottom:1.5rem}.pb-10{padding-bottom:2.5rem}.pb-3{padding-bottom:0.75rem}.pr-1{padding-right:0.25rem}.pt-2{padding-top:0.5rem}.pt-4{padding-top:1rem}.pt-5{padding-top:1.25rem}.pt-0\.5{padding-top:0.125rem}.text-left{text-align:left}.text-center{text-align:center}.font-mono{font-family:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace}.text-2xl{font-size:1.5rem;line-height:2rem}.text-\[11px\]{font-size:11px}.text-base{font-size:1rem;line-height:1.5rem}.text-lg{font-size:1.125rem;line-height:1.75rem}.text-sm{font-size:0.875rem;line-height:1.25rem}.text-xs{font-size:0.75rem;line-height:1rem}.font-black{font-weight:900}.font-bold{font-weight:700}.font-extrabold{font-weight:800}.font-medium{font-weight:500}.uppercase{text-transform:uppercase}.leading-relaxed{line-height:1.625}.tracking-tight{letter-spacing:-0.025em}.tracking-wide{letter-spacing:0.025em}.tracking-wider{letter-spacing:0.05em}.text-emerald-300{--tw-text-opacity:1;color:rgb(110 231 183 / var(--tw-text-opacity, 1))}.text-emerald-400{--tw-text-opacity:1;color:rgb(52 211 153 / var(--tw-text-opacity, 1))}.text-emerald-700{--tw-text-opacity:1;color:rgb(4 120 87 / var(--tw-text-opacity, 1))}.text-gold-400{--tw-text-opacity:1;color:rgb(223 182 66 / var(--tw-text-opacity, 1))}.text-gold-600{--tw-text-opacity:1;color:rgb(163 126 28 / var(--tw-text-opacity, 1))}.text-gray-400{--tw-text-opacity:1;color:rgb(156 163 175 / var(--tw-text-opacity, 1))}.text-gray-500{--tw-text-opacity:1;color:rgb(107 114 128 / var(--tw-text-opacity, 1))}.text-gray-600{--tw-text-opacity:1;color:rgb(75 85 99 / var(--tw-text-opacity, 1))}.text-gray-700{--tw-text-opacity:1;color:rgb(55 65 81 / var(--tw-text-opacity, 1))}.text-gray-800{--tw-text-opacity:1;color:rgb(31 41 55 / var(--tw-text-opacity, 1))}.text-olive-800{--tw-text-opacity:1;color:rgb(43 54 35 / var(--tw-text-opacity, 1))}.text-olive-900{--tw-text-opacity:1;color:rgb(30 38 24 / var(--tw-text-opacity, 1))}.text-olive-950{--tw-text-opacity:1;color:rgb(20 26 16 / var(--tw-text-opacity, 1))}.text-rose-300{--tw-text-opacity:1;color:rgb(253 164 175 / var(--tw-text-opacity, 1))}.text-rose-400{--tw-text-opacity:1;color:rgb(251 113 133 / var(--tw-text-opacity, 1))}.text-sand-100{--tw-text-opacity:1;color:rgb(244 243 238 / var(--tw-text-opacity, 1))}.text-sand-200{--tw-text-opacity:1;color:rgb(232 229 220 / var(--tw-text-opacity, 1))}.text-sand-300{--tw-text-opacity:1;color:rgb(215 210 195 / var(--tw-text-opacity, 1))}.text-white{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.text-olive-600{--tw-text-opacity:1;color:rgb(74 94 60 / var(--tw-text-opacity, 1))}.text-amber-800{--tw-text-opacity:1;color:rgb(146 64 14 / var(--tw-text-opacity, 1))}.antialiased{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}.shadow{--tw-shadow:0 1px 3px 0 rgb(0 0 0 / 0.1), 0 1px 2px -1px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 1px 3px 0 var(--tw-shadow-color), 0 1px 2px -1px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-2xl{--tw-shadow:0 25px 50px -12px rgb(0 0 0 / 0.25);--tw-shadow-colored:0 25px 50px -12px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-inner{--tw-shadow:inset 0 2px 4px 0 rgb(0 0 0 / 0.05);--tw-shadow-colored:inset 0 2px 4px 0 var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-lg{--tw-shadow:0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 10px 15px -3px var(--tw-shadow-color), 0 4px 6px -4px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-md{--tw-shadow:0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 4px 6px -1px var(--tw-shadow-color), 0 2px 4px -2px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-sm{--tw-shadow:0 1px 2px 0 rgb(0 0 0 / 0.05);--tw-shadow-colored:0 1px 2px 0 var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-xl{--tw-shadow:0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 20px 25px -5px var(--tw-shadow-color), 0 8px 10px -6px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.transition{transition-property:color, background-color, border-color, fill, stroke, opacity, box-shadow, transform, filter, -webkit-text-decoration-color, -webkit-backdrop-filter;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter, -webkit-text-decoration-color, -webkit-backdrop-filter;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.transition-all{transition-property:all;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.duration-300{transition-duration:300ms}.selection\:bg-gold-500 *::selection{--tw-bg-opacity:1;background-color:rgb(197 155 39 / var(--tw-bg-opacity, 1))}.selection\:text-white *::selection{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.selection\:bg-gold-500::selection{--tw-bg-opacity:1;background-color:rgb(197 155 39 / var(--tw-bg-opacity, 1))}.selection\:text-white::selection{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.hover\:border-olive-500:hover{--tw-border-opacity:1;border-color:rgb(94 118 77 / var(--tw-border-opacity, 1))}.hover\:border-olive-600:hover{--tw-border-opacity:1;border-color:rgb(74 94 60 / var(--tw-border-opacity, 1))}.hover\:bg-\[\#05b34c\]:hover{--tw-bg-opacity:1;background-color:rgb(5 179 76 / var(--tw-bg-opacity, 1))}.hover\:bg-emerald-500:hover{--tw-bg-opacity:1;background-color:rgb(16 185 129 / var(--tw-bg-opacity, 1))}.hover\:bg-emerald-600:hover{--tw-bg-opacity:1;background-color:rgb(5 150 105 / var(--tw-bg-opacity, 1))}.hover\:bg-gold-400:hover{--tw-bg-opacity:1;background-color:rgb(223 182 66 / var(--tw-bg-opacity, 1))}.hover\:bg-gold-500:hover{--tw-bg-opacity:1;background-color:rgb(197 155 39 / var(--tw-bg-opacity, 1))}.hover\:bg-olive-600:hover{--tw-bg-opacity:1;background-color:rgb(74 94 60 / var(--tw-bg-opacity, 1))}.hover\:bg-olive-700:hover{--tw-bg-opacity:1;background-color:rgb(57 72 46 / var(--tw-bg-opacity, 1))}.hover\:bg-rose-500:hover{--tw-bg-opacity:1;background-color:rgb(244 63 94 / var(--tw-bg-opacity, 1))}.hover\:bg-sand-300:hover{--tw-bg-opacity:1;background-color:rgb(215 210 195 / var(--tw-bg-opacity, 1))}.hover\:bg-sand-100:hover{--tw-bg-opacity:1;background-color:rgb(244 243 238 / var(--tw-bg-opacity, 1))}.hover\:text-gray-900:hover{--tw-text-opacity:1;color:rgb(17 24 39 / var(--tw-text-opacity, 1))}.hover\:text-olive-950:hover{--tw-text-opacity:1;color:rgb(20 26 16 / var(--tw-text-opacity, 1))}.hover\:text-white:hover{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.hover\:text-olive-900:hover{--tw-text-opacity:1;color:rgb(30 38 24 / var(--tw-text-opacity, 1))}.focus\:border-olive-700:focus{--tw-border-opacity:1;border-color:rgb(57 72 46 / var(--tw-border-opacity, 1))}.focus\:outline-none:focus{outline:2px solid transparent;outline-offset:2px}.active\:scale-95:active{--tw-scale-x:.95;--tw-scale-y:.95;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}@media (min-width: 640px){.sm\:h-9{height:2.25rem}.sm\:w-auto{width:auto}.sm\:min-w-\[115px\]{min-width:115px}.sm\:grid-cols-10{grid-template-columns:repeat(10, minmax(0, 1fr))}.sm\:grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}.sm\:flex-row{flex-direction:row}.sm\:gap-2{gap:0.5rem}.sm\:gap-4{gap:1rem}.sm\:space-y-5 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1.25rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1.25rem * var(--tw-space-y-reverse))}.sm\:p-4{padding:1rem}.sm\:p-5{padding:1.25rem}.sm\:p-6{padding:1.5rem}.sm\:p-7{padding:1.75rem}.sm\:px-3{padding-left:0.75rem;padding-right:0.75rem}.sm\:text-left{text-align:left}.sm\:text-3xl{font-size:1.875rem;line-height:2.25rem}.sm\:text-4xl{font-size:2.25rem;line-height:2.5rem}.sm\:text-base{font-size:1rem;line-height:1.5rem}.sm\:text-lg{font-size:1.125rem;line-height:1.75rem}.sm\:text-sm{font-size:0.875rem;line-height:1.25rem}}@media (min-width: 768px){.md\:flex-row{flex-direction:row}.md\:items-center{align-items:center}}@media (min-width: 1024px){.lg\:flex-row{flex-direction:row}.lg\:items-center{align-items:center}.lg\:justify-end{justify-content:flex-end}.lg\:justify-between{justify-content:space-between}.lg\:border-t-0{border-top-width:0px}.lg\:pt-0{padding-top:0px}}</style></head>
+</head>
 <body class="min-h-screen flex flex-col antialiased selection:bg-gold-500 selection:text-white">
 
   <!-- 頂部戰術儀表板 (Sticky Header) -->
   <header class="sticky top-0 z-40 bg-gradient-to-r from-olive-900 via-olive-800 to-olive-900 text-white border-b-2 border-gold-500/80 shadow-lg">
     <div class="max-w-5xl mx-auto px-4 py-3">
-      <div class="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-3">
+      <!-- 第一列：標題徽章 + 戰績紀錄 + 分享 -->
+      <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-2.5">
         <!-- 標題與單位徽章 -->
-        <div class="flex items-center gap-3">
+        <div class="flex items-center gap-3 min-w-0">
           <div class="w-11 h-11 rounded-xl bg-olive-950/90 border border-gold-500/70 flex items-center justify-center shrink-0 shadow-inner">
             <!-- 步兵交叉步槍與星徽 SVG -->
             <svg class="w-7 h-7 text-gold-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
@@ -86,11 +98,16 @@
             </svg>
           </div>
           <div class="min-w-0">
-            <div class="flex items-center gap-2 flex-wrap">
+            <div class="flex items-center gap-1.5 flex-wrap">
               <span class="text-[11px] font-bold tracking-wider px-2 py-0.5 rounded bg-gold-500/20 text-gold-400 border border-gold-500/40">
                 陸軍步兵訓練指揮部
               </span>
-              <span id="mode-badge" class="text-[11px] font-bold px-2 py-0.5 rounded bg-olive-700 text-sand-100 border border-olive-600">隨機抽測 30 題</span>
+              <span id="mode-badge" class="text-[11px] font-bold px-2 py-0.5 rounded bg-olive-700 text-sand-100 border border-olive-600">
+                隨機抽測 30 題
+              </span>
+              <span id="weighted-badge" class="hidden text-[11px] font-bold px-2 py-0.5 rounded bg-rose-600/30 text-rose-200 border border-rose-400/50" title="系統將自動提高您過去曾答錯題目的抽中機率">
+                錯題加權啟動中
+              </span>
             </div>
             <h1 class="text-base sm:text-lg font-black tracking-wide text-white mt-0.5 truncate">
               士官長正規班「兵科準則」線上刷題
@@ -98,43 +115,75 @@
           </div>
         </div>
 
-        <!-- 模式切換、狀態計數與功能按鈕 -->
-        <div class="flex flex-wrap items-center justify-between lg:justify-end gap-2 pt-2 lg:pt-0 border-t lg:border-t-0 border-olive-700/80">
-          <!-- 模式切換按鈕組 -->
+        <!-- 右側快捷功能：測驗紀錄、重新抽題、分享同袍 -->
+        <div class="flex items-center justify-between md:justify-end gap-1.5 flex-wrap">
+          <button type="button" onclick="openHistoryModal()" class="inline-flex items-center gap-1.5 px-3 py-2 rounded-xl bg-olive-950/90 hover:bg-olive-700 active:scale-95 text-gold-400 font-bold text-xs border border-gold-500/50 transition cursor-pointer" title="查看歷次測驗成績與高頻錯題統計">
+            <svg class="w-3.5 h-3.5 shrink-0" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"></path>
+            </svg>
+            <span>測驗紀錄 (<span id="history-count-badge">0</span>)</span>
+          </button>
+
+          <button type="button" onclick="confirmRestartQuiz()" class="inline-flex items-center gap-1 px-3 py-2 rounded-xl bg-olive-700 hover:bg-olive-600 active:scale-95 text-white font-bold text-xs border border-olive-500 transition cursor-pointer" title="重新抽題並洗牌選項">
+            <svg class="w-3.5 h-3.5 text-gold-400 shrink-0" fill="none" stroke="currentColor" stroke-width="2.3" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15"></path>
+            </svg>
+            <span>重新洗牌</span>
+          </button>
+
+          <button type="button" onclick="openShareModal()" class="inline-flex items-center gap-1 px-3 py-2 rounded-xl bg-gold-500 hover:bg-gold-400 active:scale-95 text-olive-950 font-black text-xs shadow transition cursor-pointer" title="分享給同袍一起刷題">
+            <svg class="w-3.5 h-3.5 shrink-0" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M8.684 13.342C8.886 12.938 9 12.482 9 12c0-.482-.114-.938-.316-1.342m0 2.684a3 3 0 110-2.684m0 2.684l6.632 3.316m-6.632-6l6.632-3.316m0 0a3 3 0 105.367-2.684 3 3 0 00-5.367 2.684zm0 9.316a3 3 0 105.368 2.684 3 3 0 00-5.368-2.684z"></path>
+            </svg>
+            <span>分享同袍</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- 第二列：模式切換 + 客製化抽測題數框 + 作答進度與計時 -->
+      <div class="flex flex-wrap items-center justify-between gap-2 pt-2.5 mt-2.5 border-t border-olive-700/80">
+        <div class="flex flex-wrap items-center gap-2">
+          <!-- 標準模式切換按鈕組 -->
           <div class="inline-flex rounded-xl bg-olive-950/90 p-1 border border-olive-700">
             <button type="button" id="btn-mode-30" onclick="requestModeSwitch('random30')" class="px-2.5 sm:px-3 py-1.5 rounded-lg text-xs font-extrabold transition bg-gold-500 text-olive-950 shadow cursor-pointer">
-              隨機抽測 30 題
+              隨機 30 題
             </button>
             <button type="button" id="btn-mode-100" onclick="requestModeSwitch('all100')" class="px-2.5 sm:px-3 py-1.5 rounded-lg text-xs font-bold transition text-sand-200 hover:text-white cursor-pointer">
               全題庫 100 題
             </button>
           </div>
 
-          <!-- 即時作答進度與計時 -->
-          <div class="flex items-center gap-2.5 bg-olive-950/90 border border-olive-700 rounded-xl px-3 py-1.5">
-            <div class="text-xs font-bold text-sand-100">
-              已作答 <span id="answered-count" class="text-gold-400 font-black text-sm">0</span> / <span id="total-count">30</span> 題
-            </div>
-            <div class="h-4 w-px bg-olive-700"></div>
-            <div id="timer-display" class="text-xs sm:text-sm font-mono font-bold text-gold-400">00:36</div>
-          </div>
-
-          <!-- 重新抽題 & 分享同袍 -->
-          <div class="flex items-center gap-1.5">
-            <button type="button" onclick="confirmRestartQuiz()" class="inline-flex items-center gap-1 px-3 py-2 rounded-xl bg-olive-700 hover:bg-olive-600 active:scale-95 text-white font-bold text-xs border border-olive-500 transition cursor-pointer" title="重新抽題">
-              <svg class="w-3.5 h-3.5 text-gold-400 shrink-0" fill="none" stroke="currentColor" stroke-width="2.3" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15"></path>
-              </svg>
-              <span>重新抽題</span>
-            </button>
-
-            <button type="button" onclick="openShareModal()" class="inline-flex items-center gap-1 px-3 py-2 rounded-xl bg-gold-500 hover:bg-gold-400 active:scale-95 text-olive-950 font-black text-xs shadow transition cursor-pointer" title="分享給同袍一起刷題">
-              <svg class="w-3.5 h-3.5 shrink-0" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" d="M8.684 13.342C8.886 12.938 9 12.482 9 12c0-.482-.114-.938-.316-1.342m0 2.684a3 3 0 110-2.684m0 2.684l6.632 3.316m-6.632-6l6.632-3.316m0 0a3 3 0 105.367-2.684 3 3 0 00-5.367 2.684zm0 9.316a3 3 0 105.368 2.684 3 3 0 00-5.368-2.684z"></path>
-              </svg>
-              <span>分享同袍</span>
+          <!-- 客製化抽測題數輸入框 -->
+          <div class="inline-flex items-center bg-olive-950/90 border border-olive-600 rounded-xl p-1 gap-1 shadow-inner">
+            <label for="custom-count-input" class="text-[11px] font-bold text-sand-300 pl-2 whitespace-nowrap">自訂題數</label>
+            <input
+              type="number"
+              id="custom-count-input"
+              min="1"
+              max="100"
+              placeholder="1~100"
+              onkeydown="if(event.key==='Enter'){ event.preventDefault(); requestCustomCountQuiz(); }"
+              class="w-16 px-2 py-1 rounded-lg bg-olive-900 border border-olive-600 focus:border-gold-400 focus:outline-none text-center text-xs font-black text-gold-400 placeholder-olive-500"
+              title="輸入 1 到 100 之間的題數"
+            >
+            <button
+              type="button"
+              id="btn-mode-custom"
+              onclick="requestCustomCountQuiz()"
+              class="px-2.5 py-1.5 rounded-lg bg-olive-700 hover:bg-gold-500 text-white hover:text-olive-950 font-extrabold text-xs transition cursor-pointer whitespace-nowrap"
+            >
+              開始抽測
             </button>
           </div>
+        </div>
+
+        <!-- 即時作答進度與計時 -->
+        <div class="flex items-center gap-2.5 bg-olive-950/90 border border-olive-700 rounded-xl px-3 py-1.5 ml-auto sm:ml-0">
+          <div class="text-xs font-bold text-sand-100">
+            已作答 <span id="answered-count" class="text-gold-400 font-black text-sm">0</span> / <span id="total-count">30</span> 題
+          </div>
+          <div class="h-4 w-px bg-olive-700"></div>
+          <div id="timer-display" class="text-xs sm:text-sm font-mono font-bold text-gold-400">00:00</div>
         </div>
       </div>
 
@@ -153,7 +202,7 @@
       <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-6">
         <div class="space-y-2">
           <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-gold-500/20 border border-gold-500/40 text-gold-400 text-xs font-bold tracking-wider">
-            <span>測驗批改完成</span>
+            <span>測驗批改完成並已自動存檔</span>
             <span>•</span>
             <span id="result-time-used">耗時 00:00</span>
           </div>
@@ -161,7 +210,7 @@
             成績結算報告
           </h2>
           <p id="result-subtitle" class="text-sm sm:text-base text-sand-200">
-            請檢視下方各題作答解析，針對錯誤題目加強複習。
+            本次錯題已自動提高後續抽考權重，請檢視下方作答解析加強複習。
           </p>
         </div>
 
@@ -180,7 +229,7 @@
           <div class="bg-olive-950/90 border border-rose-500/40 rounded-2xl p-3 sm:p-4 text-center min-w-[90px] sm:min-w-[115px]">
             <div class="text-xs text-rose-300 font-medium">答錯 / 未答</div>
             <div id="result-wrong" class="text-2xl sm:text-4xl font-black text-rose-400 mt-1">0</div>
-            <div class="text-[11px] text-gray-400 mt-0.5">需加強複習</div>
+            <div class="text-[11px] text-gray-400 mt-0.5">權重已自動提升</div>
           </div>
         </div>
       </div>
@@ -214,7 +263,7 @@
           </button>
 
           <button type="button" onclick="initNewQuiz('random30')" class="inline-flex items-center gap-1.5 px-4 py-2.5 rounded-xl bg-gold-500 hover:bg-gold-400 active:scale-95 text-olive-950 font-black text-xs sm:text-sm shadow transition cursor-pointer">
-            <span>重新隨機抽測 30 題</span>
+            <span>再抽一組新題目</span>
           </button>
         </div>
       </div>
@@ -225,24 +274,27 @@
       <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
         <div class="flex items-center gap-2">
           <span class="w-2 h-5 rounded-full bg-olive-800"></span>
-          <h2 class="text-sm sm:text-base font-black text-olive-900">快速題號導覽（點擊題號跳轉）</h2>
+          <h2 class="text-sm sm:text-base font-black text-olive-900">快速題號導覽（點擊題號跳轉 • 選項已隨機洗牌）</h2>
         </div>
         <!-- 圖例說明 -->
-        <div id="nav-legend" class="flex items-center gap-3 text-xs font-medium text-gray-600"><span class="inline-flex items-center gap-1.5"><span class="w-3 h-3 rounded bg-sand-100 border border-sand-300 inline-block"></span>未作答</span><span class="inline-flex items-center gap-1.5"><span class="w-3 h-3 rounded bg-olive-800 border border-gold-500 inline-block"></span>已作答</span></div>
+        <div id="nav-legend" class="flex items-center gap-3 text-xs font-medium text-gray-600">
+          <span class="inline-flex items-center gap-1.5"><span class="w-3 h-3 rounded bg-sand-100 border border-sand-300 inline-block"></span>未作答</span>
+          <span class="inline-flex items-center gap-1.5"><span class="w-3 h-3 rounded bg-olive-800 border border-gold-500 inline-block"></span>已作答</span>
+        </div>
       </div>
 
-      <div id="nav-grid" class="grid grid-cols-6 sm:grid-cols-10 gap-1.5 sm:gap-2 max-h-56 overflow-y-auto pr-1"><button type="button" class="h-8 sm:h-9 rounded-lg font-mono text-xs sm:text-sm font-bold border transition flex items-center justify-center cursor-pointer bg-sand-100 text-gray-600 border-sand-300 hover:border-olive-600 hover:text-olive-900">1</button><button type="button" class="h-8 sm:h-9 rounded-lg font-mono text-xs sm:text-sm font-bold border transition flex items-center justify-center cursor-pointer bg-sand-100 text-gray-600 border-sand-300 hover:border-olive-600 hover:text-olive-900">2</button><button type="button" class="h-8 sm:h-9 rounded-lg font-mono text-xs sm:text-sm font-bold border transition flex items-center justify-center cursor-pointer bg-sand-100 text-gray-600 border-sand-300 hover:border-olive-600 hover:text-olive-900">3</button><button type="button" class="h-8 sm:h-9 rounded-lg font-mono text-xs sm:text-sm font-bold border transition flex items-center justify-center cursor-pointer bg-sand-100 text-gray-600 border-sand-300 hover:border-olive-600 hover:text-olive-900">4</button><button type="button" class="h-8 sm:h-9 rounded-lg font-mono text-xs sm:text-sm font-bold border transition flex items-center justify-center cursor-pointer bg-sand-100 text-gray-600 border-sand-300 hover:border-olive-600 hover:text-olive-900">5</button><button type="button" class="h-8 sm:h-9 rounded-lg font-mono text-xs sm:text-sm font-bold border transition flex items-center justify-center cursor-pointer bg-sand-100 text-gray-600 border-sand-300 hover:border-olive-600 hover:text-olive-900">6</button><button type="button" class="h-8 sm:h-9 rounded-lg font-mono text-xs sm:text-sm font-bold border transition flex items-center justify-center cursor-pointer bg-sand-100 text-gray-600 border-sand-300 hover:border-olive-600 hover:text-olive-900">7</button><button type="button" class="h-8 sm:h-9 rounded-lg font-mono text-xs sm:text-sm font-bold border transition flex items-center justify-center cursor-pointer bg-sand-100 text-gray-600 border-sand-300 hover:border-olive-600 hover:text-olive-900">8</button><button type="button" class="h-8 sm:h-9 rounded-lg font-mono text-xs sm:text-sm font-bold border transition flex items-center justify-center cursor-pointer bg-sand-100 text-gray-600 border-sand-300 hover:border-olive-600 hover:text-olive-900">9</button><button type="button" class="h-8 sm:h-9 rounded-lg font-mono text-xs sm:text-sm font-bold border transition flex items-center justify-center cursor-pointer bg-sand-100 text-gray-600 border-sand-300 hover:border-olive-600 hover:text-olive-900">10</button><button type="button" class="h-8 sm:h-9 rounded-lg font-mono text-xs sm:text-sm font-bold border transition flex items-center justify-center cursor-pointer bg-sand-100 text-gray-600 border-sand-300 hover:border-olive-600 hover:text-olive-900">11</button><button type="button" class="h-8 sm:h-9 rounded-lg font-mono text-xs sm:text-sm font-bold border transition flex items-center justify-center cursor-pointer bg-sand-100 text-gray-600 border-sand-300 hover:border-olive-600 hover:text-olive-900">12</button><button type="button" class="h-8 sm:h-9 rounded-lg font-mono text-xs sm:text-sm font-bold border transition flex items-center justify-center cursor-pointer bg-sand-100 text-gray-600 border-sand-300 hover:border-olive-600 hover:text-olive-900">13</button><button type="button" class="h-8 sm:h-9 rounded-lg font-mono text-xs sm:text-sm font-bold border transition flex items-center justify-center cursor-pointer bg-sand-100 text-gray-600 border-sand-300 hover:border-olive-600 hover:text-olive-900">14</button><button type="button" class="h-8 sm:h-9 rounded-lg font-mono text-xs sm:text-sm font-bold border transition flex items-center justify-center cursor-pointer bg-sand-100 text-gray-600 border-sand-300 hover:border-olive-600 hover:text-olive-900">15</button><button type="button" class="h-8 sm:h-9 rounded-lg font-mono text-xs sm:text-sm font-bold border transition flex items-center justify-center cursor-pointer bg-sand-100 text-gray-600 border-sand-300 hover:border-olive-600 hover:text-olive-900">16</button><button type="button" class="h-8 sm:h-9 rounded-lg font-mono text-xs sm:text-sm font-bold border transition flex items-center justify-center cursor-pointer bg-sand-100 text-gray-600 border-sand-300 hover:border-olive-600 hover:text-olive-900">17</button><button type="button" class="h-8 sm:h-9 rounded-lg font-mono text-xs sm:text-sm font-bold border transition flex items-center justify-center cursor-pointer bg-sand-100 text-gray-600 border-sand-300 hover:border-olive-600 hover:text-olive-900">18</button><button type="button" class="h-8 sm:h-9 rounded-lg font-mono text-xs sm:text-sm font-bold border transition flex items-center justify-center cursor-pointer bg-sand-100 text-gray-600 border-sand-300 hover:border-olive-600 hover:text-olive-900">19</button><button type="button" class="h-8 sm:h-9 rounded-lg font-mono text-xs sm:text-sm font-bold border transition flex items-center justify-center cursor-pointer bg-sand-100 text-gray-600 border-sand-300 hover:border-olive-600 hover:text-olive-900">20</button><button type="button" class="h-8 sm:h-9 rounded-lg font-mono text-xs sm:text-sm font-bold border transition flex items-center justify-center cursor-pointer bg-sand-100 text-gray-600 border-sand-300 hover:border-olive-600 hover:text-olive-900">21</button><button type="button" class="h-8 sm:h-9 rounded-lg font-mono text-xs sm:text-sm font-bold border transition flex items-center justify-center cursor-pointer bg-sand-100 text-gray-600 border-sand-300 hover:border-olive-600 hover:text-olive-900">22</button><button type="button" class="h-8 sm:h-9 rounded-lg font-mono text-xs sm:text-sm font-bold border transition flex items-center justify-center cursor-pointer bg-sand-100 text-gray-600 border-sand-300 hover:border-olive-600 hover:text-olive-900">23</button><button type="button" class="h-8 sm:h-9 rounded-lg font-mono text-xs sm:text-sm font-bold border transition flex items-center justify-center cursor-pointer bg-sand-100 text-gray-600 border-sand-300 hover:border-olive-600 hover:text-olive-900">24</button><button type="button" class="h-8 sm:h-9 rounded-lg font-mono text-xs sm:text-sm font-bold border transition flex items-center justify-center cursor-pointer bg-sand-100 text-gray-600 border-sand-300 hover:border-olive-600 hover:text-olive-900">25</button><button type="button" class="h-8 sm:h-9 rounded-lg font-mono text-xs sm:text-sm font-bold border transition flex items-center justify-center cursor-pointer bg-sand-100 text-gray-600 border-sand-300 hover:border-olive-600 hover:text-olive-900">26</button><button type="button" class="h-8 sm:h-9 rounded-lg font-mono text-xs sm:text-sm font-bold border transition flex items-center justify-center cursor-pointer bg-sand-100 text-gray-600 border-sand-300 hover:border-olive-600 hover:text-olive-900">27</button><button type="button" class="h-8 sm:h-9 rounded-lg font-mono text-xs sm:text-sm font-bold border transition flex items-center justify-center cursor-pointer bg-sand-100 text-gray-600 border-sand-300 hover:border-olive-600 hover:text-olive-900">28</button><button type="button" class="h-8 sm:h-9 rounded-lg font-mono text-xs sm:text-sm font-bold border transition flex items-center justify-center cursor-pointer bg-sand-100 text-gray-600 border-sand-300 hover:border-olive-600 hover:text-olive-900">29</button><button type="button" class="h-8 sm:h-9 rounded-lg font-mono text-xs sm:text-sm font-bold border transition flex items-center justify-center cursor-pointer bg-sand-100 text-gray-600 border-sand-300 hover:border-olive-600 hover:text-olive-900">30</button></div>
+      <div id="nav-grid" class="grid grid-cols-6 sm:grid-cols-10 gap-1.5 sm:gap-2 max-h-56 overflow-y-auto pr-1"></div>
     </section>
 
     <!-- 試題卡片列表容器 -->
-    <section id="questions-container" class="space-y-4 sm:space-y-5"><article id="question-card-0" class="rounded-2xl bg-white border-2 border-sand-300 p-4 sm:p-6 shadow-sm transition"><div class="flex items-center justify-between gap-2 mb-3"><div class="flex items-center gap-2 flex-wrap"><span class="px-2.5 py-1 rounded-lg bg-olive-800 text-gold-400 font-black text-xs sm:text-sm">第 1 題</span><span class="px-2.5 py-1 rounded-lg bg-sand-100 text-olive-900 border border-sand-300 font-bold text-xs">原題庫第 68 題</span><span class="text-xs text-olive-600 font-bold">【陸軍機械化步兵連作戰教範】</span></div><span id="q-status-0" class="text-xs font-medium px-2.5 py-1 rounded-lg bg-sand-100 text-gray-500 border border-sand-300">未作答</span></div><h3 class="text-base sm:text-lg font-black text-olive-950 leading-relaxed mb-4">具高度的機動力，可行快速分合運動與有限度之越野能力，狀況許可，亦能徒涉？</h3><div class="space-y-2.5"><button type="button" id="opt-btn-0-A" onclick="selectOption(0, 'A')" class="w-full text-left p-3.5 sm:p-4 rounded-xl border border-sand-300 bg-sand-50 hover:bg-sand-100 hover:border-olive-500 text-gray-800 transition flex items-start gap-3 cursor-pointer"><span id="opt-circle-0-A" class="w-7 h-7 rounded-lg bg-white text-gray-700 border border-sand-300 font-bold text-sm flex items-center justify-center shrink-0 mt-0.5">A</span><span class="text-sm sm:text-base leading-relaxed font-medium pt-0.5">作戰能力。</span></button><button type="button" id="opt-btn-0-B" onclick="selectOption(0, 'B')" class="w-full text-left p-3.5 sm:p-4 rounded-xl border border-sand-300 bg-sand-50 hover:bg-sand-100 hover:border-olive-500 text-gray-800 transition flex items-start gap-3 cursor-pointer"><span id="opt-circle-0-B" class="w-7 h-7 rounded-lg bg-white text-gray-700 border border-sand-300 font-bold text-sm flex items-center justify-center shrink-0 mt-0.5">B</span><span class="text-sm sm:text-base leading-relaxed font-medium pt-0.5">越野能力。</span></button><button type="button" id="opt-btn-0-C" onclick="selectOption(0, 'C')" class="w-full text-left p-3.5 sm:p-4 rounded-xl border border-sand-300 bg-sand-50 hover:bg-sand-100 hover:border-olive-500 text-gray-800 transition flex items-start gap-3 cursor-pointer"><span id="opt-circle-0-C" class="w-7 h-7 rounded-lg bg-white text-gray-700 border border-sand-300 font-bold text-sm flex items-center justify-center shrink-0 mt-0.5">C</span><span class="text-sm sm:text-base leading-relaxed font-medium pt-0.5">防空能力。</span></button><button type="button" id="opt-btn-0-D" onclick="selectOption(0, 'D')" class="w-full text-left p-3.5 sm:p-4 rounded-xl border border-sand-300 bg-sand-50 hover:bg-sand-100 hover:border-olive-500 text-gray-800 transition flex items-start gap-3 cursor-pointer"><span id="opt-circle-0-D" class="w-7 h-7 rounded-lg bg-white text-gray-700 border border-sand-300 font-bold text-sm flex items-center justify-center shrink-0 mt-0.5">D</span><span class="text-sm sm:text-base leading-relaxed font-medium pt-0.5">戰技能力。</span></button></div></article><article id="question-card-1" class="rounded-2xl bg-white border-2 border-sand-300 p-4 sm:p-6 shadow-sm transition"><div class="flex items-center justify-between gap-2 mb-3"><div class="flex items-center gap-2 flex-wrap"><span class="px-2.5 py-1 rounded-lg bg-olive-800 text-gold-400 font-black text-xs sm:text-sm">第 2 題</span><span class="px-2.5 py-1 rounded-lg bg-sand-100 text-olive-900 border border-sand-300 font-bold text-xs">原題庫第 93 題</span><span class="text-xs text-olive-600 font-bold">【陸軍機械化步兵連作戰教範】</span></div><span id="q-status-1" class="text-xs font-medium px-2.5 py-1 rounded-lg bg-sand-100 text-gray-500 border border-sand-300">未作答</span></div><h3 class="text-base sm:text-lg font-black text-olive-950 leading-relaxed mb-4">防禦時之火力運用，通常所區分射擊階段，下列何者錯誤？</h3><div class="space-y-2.5"><button type="button" id="opt-btn-1-A" onclick="selectOption(1, 'A')" class="w-full text-left p-3.5 sm:p-4 rounded-xl border border-sand-300 bg-sand-50 hover:bg-sand-100 hover:border-olive-500 text-gray-800 transition flex items-start gap-3 cursor-pointer"><span id="opt-circle-1-A" class="w-7 h-7 rounded-lg bg-white text-gray-700 border border-sand-300 font-bold text-sm flex items-center justify-center shrink-0 mt-0.5">A</span><span class="text-sm sm:text-base leading-relaxed font-medium pt-0.5">遠距離射擊。</span></button><button type="button" id="opt-btn-1-B" onclick="selectOption(1, 'B')" class="w-full text-left p-3.5 sm:p-4 rounded-xl border border-sand-300 bg-sand-50 hover:bg-sand-100 hover:border-olive-500 text-gray-800 transition flex items-start gap-3 cursor-pointer"><span id="opt-circle-1-B" class="w-7 h-7 rounded-lg bg-white text-gray-700 border border-sand-300 font-bold text-sm flex items-center justify-center shrink-0 mt-0.5">B</span><span class="text-sm sm:text-base leading-relaxed font-medium pt-0.5">遠端射擊。</span></button><button type="button" id="opt-btn-1-C" onclick="selectOption(1, 'C')" class="w-full text-left p-3.5 sm:p-4 rounded-xl border border-sand-300 bg-sand-50 hover:bg-sand-100 hover:border-olive-500 text-gray-800 transition flex items-start gap-3 cursor-pointer"><span id="opt-circle-1-C" class="w-7 h-7 rounded-lg bg-white text-gray-700 border border-sand-300 font-bold text-sm flex items-center justify-center shrink-0 mt-0.5">C</span><span class="text-sm sm:text-base leading-relaxed font-medium pt-0.5">近距離射擊。</span></button><button type="button" id="opt-btn-1-D" onclick="selectOption(1, 'D')" class="w-full text-left p-3.5 sm:p-4 rounded-xl border border-sand-300 bg-sand-50 hover:bg-sand-100 hover:border-olive-500 text-gray-800 transition flex items-start gap-3 cursor-pointer"><span id="opt-circle-1-D" class="w-7 h-7 rounded-lg bg-white text-gray-700 border border-sand-300 font-bold text-sm flex items-center justify-center shrink-0 mt-0.5">D</span><span class="text-sm sm:text-base leading-relaxed font-medium pt-0.5">防護射擊。</span></button></div></article><article id="question-card-2" class="rounded-2xl bg-white border-2 border-sand-300 p-4 sm:p-6 shadow-sm transition"><div class="flex items-center justify-between gap-2 mb-3"><div class="flex items-center gap-2 flex-wrap"><span class="px-2.5 py-1 rounded-lg bg-olive-800 text-gold-400 font-black text-xs sm:text-sm">第 3 題</span><span class="px-2.5 py-1 rounded-lg bg-sand-100 text-olive-900 border border-sand-300 font-bold text-xs">原題庫第 76 題</span><span class="text-xs text-olive-600 font-bold">【陸軍機械化步兵連作戰教範】</span></div><span id="q-status-2" class="text-xs font-medium px-2.5 py-1 rounded-lg bg-sand-100 text-gray-500 border border-sand-300">未作答</span></div><h3 class="text-base sm:text-lg font-black text-olive-950 leading-relaxed mb-4">情報蒐集範圍何者為非？</h3><div class="space-y-2.5"><button type="button" id="opt-btn-2-A" onclick="selectOption(2, 'A')" class="w-full text-left p-3.5 sm:p-4 rounded-xl border border-sand-300 bg-sand-50 hover:bg-sand-100 hover:border-olive-500 text-gray-800 transition flex items-start gap-3 cursor-pointer"><span id="opt-circle-2-A" class="w-7 h-7 rounded-lg bg-white text-gray-700 border border-sand-300 font-bold text-sm flex items-center justify-center shrink-0 mt-0.5">A</span><span class="text-sm sm:text-base leading-relaxed font-medium pt-0.5">敵情。</span></button><button type="button" id="opt-btn-2-B" onclick="selectOption(2, 'B')" class="w-full text-left p-3.5 sm:p-4 rounded-xl border border-sand-300 bg-sand-50 hover:bg-sand-100 hover:border-olive-500 text-gray-800 transition flex items-start gap-3 cursor-pointer"><span id="opt-circle-2-B" class="w-7 h-7 rounded-lg bg-white text-gray-700 border border-sand-300 font-bold text-sm flex items-center justify-center shrink-0 mt-0.5">B</span><span class="text-sm sm:text-base leading-relaxed font-medium pt-0.5">天候。</span></button><button type="button" id="opt-btn-2-C" onclick="selectOption(2, 'C')" class="w-full text-left p-3.5 sm:p-4 rounded-xl border border-sand-300 bg-sand-50 hover:bg-sand-100 hover:border-olive-500 text-gray-800 transition flex items-start gap-3 cursor-pointer"><span id="opt-circle-2-C" class="w-7 h-7 rounded-lg bg-white text-gray-700 border border-sand-300 font-bold text-sm flex items-center justify-center shrink-0 mt-0.5">C</span><span class="text-sm sm:text-base leading-relaxed font-medium pt-0.5">商情。</span></button><button type="button" id="opt-btn-2-D" onclick="selectOption(2, 'D')" class="w-full text-left p-3.5 sm:p-4 rounded-xl border border-sand-300 bg-sand-50 hover:bg-sand-100 hover:border-olive-500 text-gray-800 transition flex items-start gap-3 cursor-pointer"><span id="opt-circle-2-D" class="w-7 h-7 rounded-lg bg-white text-gray-700 border border-sand-300 font-bold text-sm flex items-center justify-center shrink-0 mt-0.5">D</span><span class="text-sm sm:text-base leading-relaxed font-medium pt-0.5">戰地人文。</span></button></div></article><article id="question-card-3" class="rounded-2xl bg-white border-2 border-sand-300 p-4 sm:p-6 shadow-sm transition"><div class="flex items-center justify-between gap-2 mb-3"><div class="flex items-center gap-2 flex-wrap"><span class="px-2.5 py-1 rounded-lg bg-olive-800 text-gold-400 font-black text-xs sm:text-sm">第 4 題</span><span class="px-2.5 py-1 rounded-lg bg-sand-100 text-olive-900 border border-sand-300 font-bold text-xs">原題庫第 51 題</span><span class="text-xs text-olive-600 font-bold">【陸軍機械化步兵連作戰教範】</span></div><span id="q-status-3" class="text-xs font-medium px-2.5 py-1 rounded-lg bg-sand-100 text-gray-500 border border-sand-300">未作答</span></div><h3 class="text-base sm:text-lg font-black text-olive-950 leading-relaxed mb-4">81 迫擊砲排射擊命令應納入何種層級火力支援計畫管制？</h3><div class="space-y-2.5"><button type="button" id="opt-btn-3-A" onclick="selectOption(3, 'A')" class="w-full text-left p-3.5 sm:p-4 rounded-xl border border-sand-300 bg-sand-50 hover:bg-sand-100 hover:border-olive-500 text-gray-800 transition flex items-start gap-3 cursor-pointer"><span id="opt-circle-3-A" class="w-7 h-7 rounded-lg bg-white text-gray-700 border border-sand-300 font-bold text-sm flex items-center justify-center shrink-0 mt-0.5">A</span><span class="text-sm sm:text-base leading-relaxed font-medium pt-0.5">連火力支援計畫。</span></button><button type="button" id="opt-btn-3-B" onclick="selectOption(3, 'B')" class="w-full text-left p-3.5 sm:p-4 rounded-xl border border-sand-300 bg-sand-50 hover:bg-sand-100 hover:border-olive-500 text-gray-800 transition flex items-start gap-3 cursor-pointer"><span id="opt-circle-3-B" class="w-7 h-7 rounded-lg bg-white text-gray-700 border border-sand-300 font-bold text-sm flex items-center justify-center shrink-0 mt-0.5">B</span><span class="text-sm sm:text-base leading-relaxed font-medium pt-0.5">旅火力支援計畫。</span></button><button type="button" id="opt-btn-3-C" onclick="selectOption(3, 'C')" class="w-full text-left p-3.5 sm:p-4 rounded-xl border border-sand-300 bg-sand-50 hover:bg-sand-100 hover:border-olive-500 text-gray-800 transition flex items-start gap-3 cursor-pointer"><span id="opt-circle-3-C" class="w-7 h-7 rounded-lg bg-white text-gray-700 border border-sand-300 font-bold text-sm flex items-center justify-center shrink-0 mt-0.5">C</span><span class="text-sm sm:text-base leading-relaxed font-medium pt-0.5">營火力支援計畫。</span></button><button type="button" id="opt-btn-3-D" onclick="selectOption(3, 'D')" class="w-full text-left p-3.5 sm:p-4 rounded-xl border border-sand-300 bg-sand-50 hover:bg-sand-100 hover:border-olive-500 text-gray-800 transition flex items-start gap-3 cursor-pointer"><span id="opt-circle-3-D" class="w-7 h-7 rounded-lg bg-white text-gray-700 border border-sand-300 font-bold text-sm flex items-center justify-center shrink-0 mt-0.5">D</span><span class="text-sm sm:text-base leading-relaxed font-medium pt-0.5">班火力支援計畫。</span></button></div></article><article id="question-card-4" class="rounded-2xl bg-white border-2 border-sand-300 p-4 sm:p-6 shadow-sm transition"><div class="flex items-center justify-between gap-2 mb-3"><div class="flex items-center gap-2 flex-wrap"><span class="px-2.5 py-1 rounded-lg bg-olive-800 text-gold-400 font-black text-xs sm:text-sm">第 5 題</span><span class="px-2.5 py-1 rounded-lg bg-sand-100 text-olive-900 border border-sand-300 font-bold text-xs">原題庫第 35 題</span><span class="text-xs text-olive-600 font-bold">【陸軍步兵連、排作戰教範】</span></div><span id="q-status-4" class="text-xs font-medium px-2.5 py-1 rounded-lg bg-sand-100 text-gray-500 border border-sand-300">未作答</span></div><h3 class="text-base sm:text-lg font-black text-olive-950 leading-relaxed mb-4">警戒所用兵力，須視任務、敵情、地形、天候、可供使用部隊及警戒時間而定，通常最高不宜超過建制部隊多少？</h3><div class="space-y-2.5"><button type="button" id="opt-btn-4-A" onclick="selectOption(4, 'A')" class="w-full text-left p-3.5 sm:p-4 rounded-xl border border-sand-300 bg-sand-50 hover:bg-sand-100 hover:border-olive-500 text-gray-800 transition flex items-start gap-3 cursor-pointer"><span id="opt-circle-4-A" class="w-7 h-7 rounded-lg bg-white text-gray-700 border border-sand-300 font-bold text-sm flex items-center justify-center shrink-0 mt-0.5">A</span><span class="text-sm sm:text-base leading-relaxed font-medium pt-0.5">1/3。</span></button><button type="button" id="opt-btn-4-B" onclick="selectOption(4, 'B')" class="w-full text-left p-3.5 sm:p-4 rounded-xl border border-sand-300 bg-sand-50 hover:bg-sand-100 hover:border-olive-500 text-gray-800 transition flex items-start gap-3 cursor-pointer"><span id="opt-circle-4-B" class="w-7 h-7 rounded-lg bg-white text-gray-700 border border-sand-300 font-bold text-sm flex items-center justify-center shrink-0 mt-0.5">B</span><span class="text-sm sm:text-base leading-relaxed font-medium pt-0.5">1/9。</span></button><button type="button" id="opt-btn-4-C" onclick="selectOption(4, 'C')" class="w-full text-left p-3.5 sm:p-4 rounded-xl border border-sand-300 bg-sand-50 hover:bg-sand-100 hover:border-olive-500 text-gray-800 transition flex items-start gap-3 cursor-pointer"><span id="opt-circle-4-C" class="w-7 h-7 rounded-lg bg-white text-gray-700 border border-sand-300 font-bold text-sm flex items-center justify-center shrink-0 mt-0.5">C</span><span class="text-sm sm:text-base leading-relaxed font-medium pt-0.5">2/3。</span></button><button type="button" id="opt-btn-4-D" onclick="selectOption(4, 'D')" class="w-full text-left p-3.5 sm:p-4 rounded-xl border border-sand-300 bg-sand-50 hover:bg-sand-100 hover:border-olive-500 text-gray-800 transition flex items-start gap-3 cursor-pointer"><span id="opt-circle-4-D" class="w-7 h-7 rounded-lg bg-white text-gray-700 border border-sand-300 font-bold text-sm flex items-center justify-center shrink-0 mt-0.5">D</span><span class="text-sm sm:text-base leading-relaxed font-medium pt-0.5">2/9。</span></button></div></article><article id="question-card-5" class="rounded-2xl bg-white border-2 border-sand-300 p-4 sm:p-6 shadow-sm transition"><div class="flex items-center justify-between gap-2 mb-3"><div class="flex items-center gap-2 flex-wrap"><span class="px-2.5 py-1 rounded-lg bg-olive-800 text-gold-400 font-black text-xs sm:text-sm">第 6 題</span><span class="px-2.5 py-1 rounded-lg bg-sand-100 text-olive-900 border border-sand-300 font-bold text-xs">原題庫第 29 題</span><span class="text-xs text-olive-600 font-bold">【陸軍步兵連、排作戰教範】</span></div><span id="q-status-5" class="text-xs font-medium px-2.5 py-1 rounded-lg bg-sand-100 text-gray-500 border border-sand-300">未作答</span></div><h3 class="text-base sm:text-lg font-black text-olive-950 leading-relaxed mb-4">受領任務的步驟何者為非？</h3><div class="space-y-2.5"><button type="button" id="opt-btn-5-A" onclick="selectOption(5, 'A')" class="w-full text-left p-3.5 sm:p-4 rounded-xl border border-sand-300 bg-sand-50 hover:bg-sand-100 hover:border-olive-500 text-gray-800 transition flex items-start gap-3 cursor-pointer"><span id="opt-circle-5-A" class="w-7 h-7 rounded-lg bg-white text-gray-700 border border-sand-300 font-bold text-sm flex items-center justify-center shrink-0 mt-0.5">A</span><span class="text-sm sm:text-base leading-relaxed font-medium pt-0.5">確實瞭解任務。</span></button><button type="button" id="opt-btn-5-B" onclick="selectOption(5, 'B')" class="w-full text-left p-3.5 sm:p-4 rounded-xl border border-sand-300 bg-sand-50 hover:bg-sand-100 hover:border-olive-500 text-gray-800 transition flex items-start gap-3 cursor-pointer"><span id="opt-circle-5-B" class="w-7 h-7 rounded-lg bg-white text-gray-700 border border-sand-300 font-bold text-sm flex items-center justify-center shrink-0 mt-0.5">B</span><span class="text-sm sm:text-base leading-relaxed font-medium pt-0.5">擬定初步時間管制。</span></button><button type="button" id="opt-btn-5-C" onclick="selectOption(5, 'C')" class="w-full text-left p-3.5 sm:p-4 rounded-xl border border-sand-300 bg-sand-50 hover:bg-sand-100 hover:border-olive-500 text-gray-800 transition flex items-start gap-3 cursor-pointer"><span id="opt-circle-5-C" class="w-7 h-7 rounded-lg bg-white text-gray-700 border border-sand-300 font-bold text-sm flex items-center justify-center shrink-0 mt-0.5">C</span><span class="text-sm sm:text-base leading-relaxed font-medium pt-0.5">分析地形、天候、敵情。</span></button><button type="button" id="opt-btn-5-D" onclick="selectOption(5, 'D')" class="w-full text-left p-3.5 sm:p-4 rounded-xl border border-sand-300 bg-sand-50 hover:bg-sand-100 hover:border-olive-500 text-gray-800 transition flex items-start gap-3 cursor-pointer"><span id="opt-circle-5-D" class="w-7 h-7 rounded-lg bg-white text-gray-700 border border-sand-300 font-bold text-sm flex items-center justify-center shrink-0 mt-0.5">D</span><span class="text-sm sm:text-base leading-relaxed font-medium pt-0.5">完成正式命令。</span></button></div></article><article id="question-card-6" class="rounded-2xl bg-white border-2 border-sand-300 p-4 sm:p-6 shadow-sm transition"><div class="flex items-center justify-between gap-2 mb-3"><div class="flex items-center gap-2 flex-wrap"><span class="px-2.5 py-1 rounded-lg bg-olive-800 text-gold-400 font-black text-xs sm:text-sm">第 7 題</span><span class="px-2.5 py-1 rounded-lg bg-sand-100 text-olive-900 border border-sand-300 font-bold text-xs">原題庫第 67 題</span><span class="text-xs text-olive-600 font-bold">【陸軍機械化步兵連作戰教範】</span></div><span id="q-status-6" class="text-xs font-medium px-2.5 py-1 rounded-lg bg-sand-100 text-gray-500 border border-sand-300">未作答</span></div><h3 class="text-base sm:text-lg font-black text-olive-950 leading-relaxed mb-4">何者為戰鬥支援部隊？</h3><div class="space-y-2.5"><button type="button" id="opt-btn-6-A" onclick="selectOption(6, 'A')" class="w-full text-left p-3.5 sm:p-4 rounded-xl border border-sand-300 bg-sand-50 hover:bg-sand-100 hover:border-olive-500 text-gray-800 transition flex items-start gap-3 cursor-pointer"><span id="opt-circle-6-A" class="w-7 h-7 rounded-lg bg-white text-gray-700 border border-sand-300 font-bold text-sm flex items-center justify-center shrink-0 mt-0.5">A</span><span class="text-sm sm:text-base leading-relaxed font-medium pt-0.5">步兵。</span></button><button type="button" id="opt-btn-6-B" onclick="selectOption(6, 'B')" class="w-full text-left p-3.5 sm:p-4 rounded-xl border border-sand-300 bg-sand-50 hover:bg-sand-100 hover:border-olive-500 text-gray-800 transition flex items-start gap-3 cursor-pointer"><span id="opt-circle-6-B" class="w-7 h-7 rounded-lg bg-white text-gray-700 border border-sand-300 font-bold text-sm flex items-center justify-center shrink-0 mt-0.5">B</span><span class="text-sm sm:text-base leading-relaxed font-medium pt-0.5">工兵。</span></button><button type="button" id="opt-btn-6-C" onclick="selectOption(6, 'C')" class="w-full text-left p-3.5 sm:p-4 rounded-xl border border-sand-300 bg-sand-50 hover:bg-sand-100 hover:border-olive-500 text-gray-800 transition flex items-start gap-3 cursor-pointer"><span id="opt-circle-6-C" class="w-7 h-7 rounded-lg bg-white text-gray-700 border border-sand-300 font-bold text-sm flex items-center justify-center shrink-0 mt-0.5">C</span><span class="text-sm sm:text-base leading-relaxed font-medium pt-0.5">裝甲兵。</span></button><button type="button" id="opt-btn-6-D" onclick="selectOption(6, 'D')" class="w-full text-left p-3.5 sm:p-4 rounded-xl border border-sand-300 bg-sand-50 hover:bg-sand-100 hover:border-olive-500 text-gray-800 transition flex items-start gap-3 cursor-pointer"><span id="opt-circle-6-D" class="w-7 h-7 rounded-lg bg-white text-gray-700 border border-sand-300 font-bold text-sm flex items-center justify-center shrink-0 mt-0.5">D</span><span class="text-sm sm:text-base leading-relaxed font-medium pt-0.5">機械化步兵。</span></button></div></article><article id="question-card-7" class="rounded-2xl bg-white border-2 border-sand-300 p-4 sm:p-6 shadow-sm transition"><div class="flex items-center justify-between gap-2 mb-3"><div class="flex items-center gap-2 flex-wrap"><span class="px-2.5 py-1 rounded-lg bg-olive-800 text-gold-400 font-black text-xs sm:text-sm">第 8 題</span><span class="px-2.5 py-1 rounded-lg bg-sand-100 text-olive-900 border border-sand-300 font-bold text-xs">原題庫第 32 題</span><span class="text-xs text-olive-600 font-bold">【陸軍步兵連、排作戰教範】</span></div><span id="q-status-7" class="text-xs font-medium px-2.5 py-1 rounded-lg bg-sand-100 text-gray-500 border border-sand-300">未作答</span></div><h3 class="text-base sm:text-lg font-black text-olive-950 leading-relaxed mb-4">部隊機動時處置事項的步驟何者為非？</h3><div class="space-y-2.5"><button type="button" id="opt-btn-7-A" onclick="selectOption(7, 'A')" class="w-full text-left p-3.5 sm:p-4 rounded-xl border border-sand-300 bg-sand-50 hover:bg-sand-100 hover:border-olive-500 text-gray-800 transition flex items-start gap-3 cursor-pointer"><span id="opt-circle-7-A" class="w-7 h-7 rounded-lg bg-white text-gray-700 border border-sand-300 font-bold text-sm flex items-center justify-center shrink-0 mt-0.5">A</span><span class="text-sm sm:text-base leading-relaxed font-medium pt-0.5">規劃偵察。</span></button><button type="button" id="opt-btn-7-B" onclick="selectOption(7, 'B')" class="w-full text-left p-3.5 sm:p-4 rounded-xl border border-sand-300 bg-sand-50 hover:bg-sand-100 hover:border-olive-500 text-gray-800 transition flex items-start gap-3 cursor-pointer"><span id="opt-circle-7-B" class="w-7 h-7 rounded-lg bg-white text-gray-700 border border-sand-300 font-bold text-sm flex items-center justify-center shrink-0 mt-0.5">B</span><span class="text-sm sm:text-base leading-relaxed font-medium pt-0.5">計畫下達命令。</span></button><button type="button" id="opt-btn-7-C" onclick="selectOption(7, 'C')" class="w-full text-left p-3.5 sm:p-4 rounded-xl border border-sand-300 bg-sand-50 hover:bg-sand-100 hover:border-olive-500 text-gray-800 transition flex items-start gap-3 cursor-pointer"><span id="opt-circle-7-C" class="w-7 h-7 rounded-lg bg-white text-gray-700 border border-sand-300 font-bold text-sm flex items-center justify-center shrink-0 mt-0.5">C</span><span class="text-sm sm:text-base leading-relaxed font-medium pt-0.5">部隊調動。</span></button></div></article><article id="question-card-8" class="rounded-2xl bg-white border-2 border-sand-300 p-4 sm:p-6 shadow-sm transition"><div class="flex items-center justify-between gap-2 mb-3"><div class="flex items-center gap-2 flex-wrap"><span class="px-2.5 py-1 rounded-lg bg-olive-800 text-gold-400 font-black text-xs sm:text-sm">第 9 題</span><span class="px-2.5 py-1 rounded-lg bg-sand-100 text-olive-900 border border-sand-300 font-bold text-xs">原題庫第 10 題</span><span class="text-xs text-olive-600 font-bold">【陸軍步兵連、排作戰教範】</span></div><span id="q-status-8" class="text-xs font-medium px-2.5 py-1 rounded-lg bg-sand-100 text-gray-500 border border-sand-300">未作答</span></div><h3 class="text-base sm:text-lg font-black text-olive-950 leading-relaxed mb-4">步兵連可藉那些通信方法之運用，使連長能主動有效指揮部隊？</h3><div class="space-y-2.5"><button type="button" id="opt-btn-8-A" onclick="selectOption(8, 'A')" class="w-full text-left p-3.5 sm:p-4 rounded-xl border border-sand-300 bg-sand-50 hover:bg-sand-100 hover:border-olive-500 text-gray-800 transition flex items-start gap-3 cursor-pointer"><span id="opt-circle-8-A" class="w-7 h-7 rounded-lg bg-white text-gray-700 border border-sand-300 font-bold text-sm flex items-center justify-center shrink-0 mt-0.5">A</span><span class="text-sm sm:text-base leading-relaxed font-medium pt-0.5">有(無)線電。</span></button><button type="button" id="opt-btn-8-B" onclick="selectOption(8, 'B')" class="w-full text-left p-3.5 sm:p-4 rounded-xl border border-sand-300 bg-sand-50 hover:bg-sand-100 hover:border-olive-500 text-gray-800 transition flex items-start gap-3 cursor-pointer"><span id="opt-circle-8-B" class="w-7 h-7 rounded-lg bg-white text-gray-700 border border-sand-300 font-bold text-sm flex items-center justify-center shrink-0 mt-0.5">B</span><span class="text-sm sm:text-base leading-relaxed font-medium pt-0.5">以上皆是。</span></button><button type="button" id="opt-btn-8-C" onclick="selectOption(8, 'C')" class="w-full text-left p-3.5 sm:p-4 rounded-xl border border-sand-300 bg-sand-50 hover:bg-sand-100 hover:border-olive-500 text-gray-800 transition flex items-start gap-3 cursor-pointer"><span id="opt-circle-8-C" class="w-7 h-7 rounded-lg bg-white text-gray-700 border border-sand-300 font-bold text-sm flex items-center justify-center shrink-0 mt-0.5">C</span><span class="text-sm sm:text-base leading-relaxed font-medium pt-0.5">傳達、視號。</span></button><button type="button" id="opt-btn-8-D" onclick="selectOption(8, 'D')" class="w-full text-left p-3.5 sm:p-4 rounded-xl border border-sand-300 bg-sand-50 hover:bg-sand-100 hover:border-olive-500 text-gray-800 transition flex items-start gap-3 cursor-pointer"><span id="opt-circle-8-D" class="w-7 h-7 rounded-lg bg-white text-gray-700 border border-sand-300 font-bold text-sm flex items-center justify-center shrink-0 mt-0.5">D</span><span class="text-sm sm:text-base leading-relaxed font-medium pt-0.5">聲號。</span></button></div></article><article id="question-card-9" class="rounded-2xl bg-white border-2 border-sand-300 p-4 sm:p-6 shadow-sm transition"><div class="flex items-center justify-between gap-2 mb-3"><div class="flex items-center gap-2 flex-wrap"><span class="px-2.5 py-1 rounded-lg bg-olive-800 text-gold-400 font-black text-xs sm:text-sm">第 10 題</span><span class="px-2.5 py-1 rounded-lg bg-sand-100 text-olive-900 border border-sand-300 font-bold text-xs">原題庫第 72 題</span><span class="text-xs text-olive-600 font-bold">【陸軍機械化步兵連作戰教範】</span></div><span id="q-status-9" class="text-xs font-medium px-2.5 py-1 rounded-lg bg-sand-100 text-gray-500 border border-sand-300">未作答</span></div><h3 class="text-base sm:text-lg font-black text-olive-950 leading-relaxed mb-4">處置下列事項的步驟何者為非？</h3><div class="space-y-2.5"><button type="button" id="opt-btn-9-A" onclick="selectOption(9, 'A')" class="w-full text-left p-3.5 sm:p-4 rounded-xl border border-sand-300 bg-sand-50 hover:bg-sand-100 hover:border-olive-500 text-gray-800 transition flex items-start gap-3 cursor-pointer"><span id="opt-circle-9-A" class="w-7 h-7 rounded-lg bg-white text-gray-700 border border-sand-300 font-bold text-sm flex items-center justify-center shrink-0 mt-0.5">A</span><span class="text-sm sm:text-base leading-relaxed font-medium pt-0.5">規劃偵察。</span></button><button type="button" id="opt-btn-9-B" onclick="selectOption(9, 'B')" class="w-full text-left p-3.5 sm:p-4 rounded-xl border border-sand-300 bg-sand-50 hover:bg-sand-100 hover:border-olive-500 text-gray-800 transition flex items-start gap-3 cursor-pointer"><span id="opt-circle-9-B" class="w-7 h-7 rounded-lg bg-white text-gray-700 border border-sand-300 font-bold text-sm flex items-center justify-center shrink-0 mt-0.5">B</span><span class="text-sm sm:text-base leading-relaxed font-medium pt-0.5">計畫下達命令。</span></button><button type="button" id="opt-btn-9-C" onclick="selectOption(9, 'C')" class="w-full text-left p-3.5 sm:p-4 rounded-xl border border-sand-300 bg-sand-50 hover:bg-sand-100 hover:border-olive-500 text-gray-800 transition flex items-start gap-3 cursor-pointer"><span id="opt-circle-9-C" class="w-7 h-7 rounded-lg bg-white text-gray-700 border border-sand-300 font-bold text-sm flex items-center justify-center shrink-0 mt-0.5">C</span><span class="text-sm sm:text-base leading-relaxed font-medium pt-0.5">部隊調動。</span></button><button type="button" id="opt-btn-9-D" onclick="selectOption(9, 'D')" class="w-full text-left p-3.5 sm:p-4 rounded-xl border border-sand-300 bg-sand-50 hover:bg-sand-100 hover:border-olive-500 text-gray-800 transition flex items-start gap-3 cursor-pointer"><span id="opt-circle-9-D" class="w-7 h-7 rounded-lg bg-white text-gray-700 border border-sand-300 font-bold text-sm flex items-center justify-center shrink-0 mt-0.5">D</span><span class="text-sm sm:text-base leading-relaxed font-medium pt-0.5">計畫偵察。</span></button></div></article><article id="question-card-10" class="rounded-2xl bg-white border-2 border-sand-300 p-4 sm:p-6 shadow-sm transition"><div class="flex items-center justify-between gap-2 mb-3"><div class="flex items-center gap-2 flex-wrap"><span class="px-2.5 py-1 rounded-lg bg-olive-800 text-gold-400 font-black text-xs sm:text-sm">第 11 題</span><span class="px-2.5 py-1 rounded-lg bg-sand-100 text-olive-900 border border-sand-300 font-bold text-xs">原題庫第 59 題</span><span class="text-xs text-olive-600 font-bold">【陸軍機械化步兵連作戰教範】</span></div><span id="q-status-10" class="text-xs font-medium px-2.5 py-1 rounded-lg bg-sand-100 text-gray-500 border border-sand-300">未作答</span></div><h3 class="text-base sm:text-lg font-black text-olive-950 leading-relaxed mb-4">戰力之發揮，端賴適切之運用哪些手段，以期對臨機狀況作迅速之處置？</h3><div class="space-y-2.5"><button type="button" id="opt-btn-10-A" onclick="selectOption(10, 'A')" class="w-full text-left p-3.5 sm:p-4 rounded-xl border border-sand-300 bg-sand-50 hover:bg-sand-100 hover:border-olive-500 text-gray-800 transition flex items-start gap-3 cursor-pointer"><span id="opt-circle-10-A" class="w-7 h-7 rounded-lg bg-white text-gray-700 border border-sand-300 font-bold text-sm flex items-center justify-center shrink-0 mt-0.5">A</span><span class="text-sm sm:text-base leading-relaxed font-medium pt-0.5">火力。</span></button><button type="button" id="opt-btn-10-B" onclick="selectOption(10, 'B')" class="w-full text-left p-3.5 sm:p-4 rounded-xl border border-sand-300 bg-sand-50 hover:bg-sand-100 hover:border-olive-500 text-gray-800 transition flex items-start gap-3 cursor-pointer"><span id="opt-circle-10-B" class="w-7 h-7 rounded-lg bg-white text-gray-700 border border-sand-300 font-bold text-sm flex items-center justify-center shrink-0 mt-0.5">B</span><span class="text-sm sm:text-base leading-relaxed font-medium pt-0.5">兵力。</span></button><button type="button" id="opt-btn-10-C" onclick="selectOption(10, 'C')" class="w-full text-left p-3.5 sm:p-4 rounded-xl border border-sand-300 bg-sand-50 hover:bg-sand-100 hover:border-olive-500 text-gray-800 transition flex items-start gap-3 cursor-pointer"><span id="opt-circle-10-C" class="w-7 h-7 rounded-lg bg-white text-gray-700 border border-sand-300 font-bold text-sm flex items-center justify-center shrink-0 mt-0.5">C</span><span class="text-sm sm:text-base leading-relaxed font-medium pt-0.5">掌握。</span></button><button type="button" id="opt-btn-10-D" onclick="selectOption(10, 'D')" class="w-full text-left p-3.5 sm:p-4 rounded-xl border border-sand-300 bg-sand-50 hover:bg-sand-100 hover:border-olive-500 text-gray-800 transition flex items-start gap-3 cursor-pointer"><span id="opt-circle-10-D" class="w-7 h-7 rounded-lg bg-white text-gray-700 border border-sand-300 font-bold text-sm flex items-center justify-center shrink-0 mt-0.5">D</span><span class="text-sm sm:text-base leading-relaxed font-medium pt-0.5">後勤。</span></button></div></article><article id="question-card-11" class="rounded-2xl bg-white border-2 border-sand-300 p-4 sm:p-6 shadow-sm transition"><div class="flex items-center justify-between gap-2 mb-3"><div class="flex items-center gap-2 flex-wrap"><span class="px-2.5 py-1 rounded-lg bg-olive-800 text-gold-400 font-black text-xs sm:text-sm">第 12 題</span><span class="px-2.5 py-1 rounded-lg bg-sand-100 text-olive-900 border border-sand-300 font-bold text-xs">原題庫第 96 題</span><span class="text-xs text-olive-600 font-bold">【陸軍機械化步兵連作戰教範】</span></div><span id="q-status-11" class="text-xs font-medium px-2.5 py-1 rounded-lg bg-sand-100 text-gray-500 border border-sand-300">未作答</span></div><h3 class="text-base sm:text-lg font-black text-olive-950 leading-relaxed mb-4">以何種通信手段為主要之工具，有線電及傳令、聲、視號通信為輔，並請求交替、重疊使用，相互配合，確保通信連絡之暢通？</h3><div class="space-y-2.5"><button type="button" id="opt-btn-11-A" onclick="selectOption(11, 'A')" class="w-full text-left p-3.5 sm:p-4 rounded-xl border border-sand-300 bg-sand-50 hover:bg-sand-100 hover:border-olive-500 text-gray-800 transition flex items-start gap-3 cursor-pointer"><span id="opt-circle-11-A" class="w-7 h-7 rounded-lg bg-white text-gray-700 border border-sand-300 font-bold text-sm flex items-center justify-center shrink-0 mt-0.5">A</span><span class="text-sm sm:text-base leading-relaxed font-medium pt-0.5">有線電。</span></button><button type="button" id="opt-btn-11-B" onclick="selectOption(11, 'B')" class="w-full text-left p-3.5 sm:p-4 rounded-xl border border-sand-300 bg-sand-50 hover:bg-sand-100 hover:border-olive-500 text-gray-800 transition flex items-start gap-3 cursor-pointer"><span id="opt-circle-11-B" class="w-7 h-7 rounded-lg bg-white text-gray-700 border border-sand-300 font-bold text-sm flex items-center justify-center shrink-0 mt-0.5">B</span><span class="text-sm sm:text-base leading-relaxed font-medium pt-0.5">信記號。</span></button><button type="button" id="opt-btn-11-C" onclick="selectOption(11, 'C')" class="w-full text-left p-3.5 sm:p-4 rounded-xl border border-sand-300 bg-sand-50 hover:bg-sand-100 hover:border-olive-500 text-gray-800 transition flex items-start gap-3 cursor-pointer"><span id="opt-circle-11-C" class="w-7 h-7 rounded-lg bg-white text-gray-700 border border-sand-300 font-bold text-sm flex items-center justify-center shrink-0 mt-0.5">C</span><span class="text-sm sm:text-base leading-relaxed font-medium pt-0.5">無線電。</span></button><button type="button" id="opt-btn-11-D" onclick="selectOption(11, 'D')" class="w-full text-left p-3.5 sm:p-4 rounded-xl border border-sand-300 bg-sand-50 hover:bg-sand-100 hover:border-olive-500 text-gray-800 transition flex items-start gap-3 cursor-pointer"><span id="opt-circle-11-D" class="w-7 h-7 rounded-lg bg-white text-gray-700 border border-sand-300 font-bold text-sm flex items-center justify-center shrink-0 mt-0.5">D</span><span class="text-sm sm:text-base leading-relaxed font-medium pt-0.5">手臂記號。</span></button></div></article><article id="question-card-12" class="rounded-2xl bg-white border-2 border-sand-300 p-4 sm:p-6 shadow-sm transition"><div class="flex items-center justify-between gap-2 mb-3"><div class="flex items-center gap-2 flex-wrap"><span class="px-2.5 py-1 rounded-lg bg-olive-800 text-gold-400 font-black text-xs sm:text-sm">第 13 題</span><span class="px-2.5 py-1 rounded-lg bg-sand-100 text-olive-900 border border-sand-300 font-bold text-xs">原題庫第 58 題</span><span class="text-xs text-olive-600 font-bold">【陸軍機械化步兵連作戰教範】</span></div><span id="q-status-12" class="text-xs font-medium px-2.5 py-1 rounded-lg bg-sand-100 text-gray-500 border border-sand-300">未作答</span></div><h3 class="text-base sm:text-lg font-black text-olive-950 leading-relaxed mb-4">依據命令與準備事項督導下級從事作戰準備，下列實施的步驟何者為正確？</h3><div class="space-y-2.5"><button type="button" id="opt-btn-12-A" onclick="selectOption(12, 'A')" class="w-full text-left p-3.5 sm:p-4 rounded-xl border border-sand-300 bg-sand-50 hover:bg-sand-100 hover:border-olive-500 text-gray-800 transition flex items-start gap-3 cursor-pointer"><span id="opt-circle-12-A" class="w-7 h-7 rounded-lg bg-white text-gray-700 border border-sand-300 font-bold text-sm flex items-center justify-center shrink-0 mt-0.5">A</span><span class="text-sm sm:text-base leading-relaxed font-medium pt-0.5">作戰準備及沙盤推演。</span></button><button type="button" id="opt-btn-12-B" onclick="selectOption(12, 'B')" class="w-full text-left p-3.5 sm:p-4 rounded-xl border border-sand-300 bg-sand-50 hover:bg-sand-100 hover:border-olive-500 text-gray-800 transition flex items-start gap-3 cursor-pointer"><span id="opt-circle-12-B" class="w-7 h-7 rounded-lg bg-white text-gray-700 border border-sand-300 font-bold text-sm flex items-center justify-center shrink-0 mt-0.5">B</span><span class="text-sm sm:text-base leading-relaxed font-medium pt-0.5">戰備檢查及模型推演。</span></button><button type="button" id="opt-btn-12-C" onclick="selectOption(12, 'C')" class="w-full text-left p-3.5 sm:p-4 rounded-xl border border-sand-300 bg-sand-50 hover:bg-sand-100 hover:border-olive-500 text-gray-800 transition flex items-start gap-3 cursor-pointer"><span id="opt-circle-12-C" class="w-7 h-7 rounded-lg bg-white text-gray-700 border border-sand-300 font-bold text-sm flex items-center justify-center shrink-0 mt-0.5">C</span><span class="text-sm sm:text-base leading-relaxed font-medium pt-0.5">戰前檢查及沙盤推演。</span></button><button type="button" id="opt-btn-12-D" onclick="selectOption(12, 'D')" class="w-full text-left p-3.5 sm:p-4 rounded-xl border border-sand-300 bg-sand-50 hover:bg-sand-100 hover:border-olive-500 text-gray-800 transition flex items-start gap-3 cursor-pointer"><span id="opt-circle-12-D" class="w-7 h-7 rounded-lg bg-white text-gray-700 border border-sand-300 font-bold text-sm flex items-center justify-center shrink-0 mt-0.5">D</span><span class="text-sm sm:text-base leading-relaxed font-medium pt-0.5">戰備檢查及沙盤推演。</span></button></div></article><article id="question-card-13" class="rounded-2xl bg-white border-2 border-sand-300 p-4 sm:p-6 shadow-sm transition"><div class="flex items-center justify-between gap-2 mb-3"><div class="flex items-center gap-2 flex-wrap"><span class="px-2.5 py-1 rounded-lg bg-olive-800 text-gold-400 font-black text-xs sm:text-sm">第 14 題</span><span class="px-2.5 py-1 rounded-lg bg-sand-100 text-olive-900 border border-sand-300 font-bold text-xs">原題庫第 19 題</span><span class="text-xs text-olive-600 font-bold">【陸軍步兵連、排作戰教範】</span></div><span id="q-status-13" class="text-xs font-medium px-2.5 py-1 rounded-lg bg-sand-100 text-gray-500 border border-sand-300">未作答</span></div><h3 class="text-base sm:text-lg font-black text-olive-950 leading-relaxed mb-4">戰力之發揮，端賴適切之運用哪些手段，以期對臨機狀況作迅速之處置？</h3><div class="space-y-2.5"><button type="button" id="opt-btn-13-A" onclick="selectOption(13, 'A')" class="w-full text-left p-3.5 sm:p-4 rounded-xl border border-sand-300 bg-sand-50 hover:bg-sand-100 hover:border-olive-500 text-gray-800 transition flex items-start gap-3 cursor-pointer"><span id="opt-circle-13-A" class="w-7 h-7 rounded-lg bg-white text-gray-700 border border-sand-300 font-bold text-sm flex items-center justify-center shrink-0 mt-0.5">A</span><span class="text-sm sm:text-base leading-relaxed font-medium pt-0.5">火力。</span></button><button type="button" id="opt-btn-13-B" onclick="selectOption(13, 'B')" class="w-full text-left p-3.5 sm:p-4 rounded-xl border border-sand-300 bg-sand-50 hover:bg-sand-100 hover:border-olive-500 text-gray-800 transition flex items-start gap-3 cursor-pointer"><span id="opt-circle-13-B" class="w-7 h-7 rounded-lg bg-white text-gray-700 border border-sand-300 font-bold text-sm flex items-center justify-center shrink-0 mt-0.5">B</span><span class="text-sm sm:text-base leading-relaxed font-medium pt-0.5">兵力。</span></button><button type="button" id="opt-btn-13-C" onclick="selectOption(13, 'C')" class="w-full text-left p-3.5 sm:p-4 rounded-xl border border-sand-300 bg-sand-50 hover:bg-sand-100 hover:border-olive-500 text-gray-800 transition flex items-start gap-3 cursor-pointer"><span id="opt-circle-13-C" class="w-7 h-7 rounded-lg bg-white text-gray-700 border border-sand-300 font-bold text-sm flex items-center justify-center shrink-0 mt-0.5">C</span><span class="text-sm sm:text-base leading-relaxed font-medium pt-0.5">掌握。</span></button><button type="button" id="opt-btn-13-D" onclick="selectOption(13, 'D')" class="w-full text-left p-3.5 sm:p-4 rounded-xl border border-sand-300 bg-sand-50 hover:bg-sand-100 hover:border-olive-500 text-gray-800 transition flex items-start gap-3 cursor-pointer"><span id="opt-circle-13-D" class="w-7 h-7 rounded-lg bg-white text-gray-700 border border-sand-300 font-bold text-sm flex items-center justify-center shrink-0 mt-0.5">D</span><span class="text-sm sm:text-base leading-relaxed font-medium pt-0.5">後勤。</span></button></div></article><article id="question-card-14" class="rounded-2xl bg-white border-2 border-sand-300 p-4 sm:p-6 shadow-sm transition"><div class="flex items-center justify-between gap-2 mb-3"><div class="flex items-center gap-2 flex-wrap"><span class="px-2.5 py-1 rounded-lg bg-olive-800 text-gold-400 font-black text-xs sm:text-sm">第 15 題</span><span class="px-2.5 py-1 rounded-lg bg-sand-100 text-olive-900 border border-sand-300 font-bold text-xs">原題庫第 80 題</span><span class="text-xs text-olive-600 font-bold">【陸軍機械化步兵連作戰教範】</span></div><span id="q-status-14" class="text-xs font-medium px-2.5 py-1 rounded-lg bg-sand-100 text-gray-500 border border-sand-300">未作答</span></div><h3 class="text-base sm:text-lg font-black text-olive-950 leading-relaxed mb-4">運用敵無法克服之天然障礙，作為我之掩護，以節約兵力，連於戰鬥時，通常採取下列何種手段，維護自身安全？</h3><div class="space-y-2.5"><button type="button" id="opt-btn-14-A" onclick="selectOption(14, 'A')" class="w-full text-left p-3.5 sm:p-4 rounded-xl border border-sand-300 bg-sand-50 hover:bg-sand-100 hover:border-olive-500 text-gray-800 transition flex items-start gap-3 cursor-pointer"><span id="opt-circle-14-A" class="w-7 h-7 rounded-lg bg-white text-gray-700 border border-sand-300 font-bold text-sm flex items-center justify-center shrink-0 mt-0.5">A</span><span class="text-sm sm:text-base leading-relaxed font-medium pt-0.5">火力掩護。</span></button><button type="button" id="opt-btn-14-B" onclick="selectOption(14, 'B')" class="w-full text-left p-3.5 sm:p-4 rounded-xl border border-sand-300 bg-sand-50 hover:bg-sand-100 hover:border-olive-500 text-gray-800 transition flex items-start gap-3 cursor-pointer"><span id="opt-circle-14-B" class="w-7 h-7 rounded-lg bg-white text-gray-700 border border-sand-300 font-bold text-sm flex items-center justify-center shrink-0 mt-0.5">B</span><span class="text-sm sm:text-base leading-relaxed font-medium pt-0.5">火力戰場。</span></button><button type="button" id="opt-btn-14-C" onclick="selectOption(14, 'C')" class="w-full text-left p-3.5 sm:p-4 rounded-xl border border-sand-300 bg-sand-50 hover:bg-sand-100 hover:border-olive-500 text-gray-800 transition flex items-start gap-3 cursor-pointer"><span id="opt-circle-14-C" class="w-7 h-7 rounded-lg bg-white text-gray-700 border border-sand-300 font-bold text-sm flex items-center justify-center shrink-0 mt-0.5">C</span><span class="text-sm sm:text-base leading-relaxed font-medium pt-0.5">戰場掩護。</span></button><button type="button" id="opt-btn-14-D" onclick="selectOption(14, 'D')" class="w-full text-left p-3.5 sm:p-4 rounded-xl border border-sand-300 bg-sand-50 hover:bg-sand-100 hover:border-olive-500 text-gray-800 transition flex items-start gap-3 cursor-pointer"><span id="opt-circle-14-D" class="w-7 h-7 rounded-lg bg-white text-gray-700 border border-sand-300 font-bold text-sm flex items-center justify-center shrink-0 mt-0.5">D</span><span class="text-sm sm:text-base leading-relaxed font-medium pt-0.5">交互掩護。</span></button></div></article><article id="question-card-15" class="rounded-2xl bg-white border-2 border-sand-300 p-4 sm:p-6 shadow-sm transition"><div class="flex items-center justify-between gap-2 mb-3"><div class="flex items-center gap-2 flex-wrap"><span class="px-2.5 py-1 rounded-lg bg-olive-800 text-gold-400 font-black text-xs sm:text-sm">第 16 題</span><span class="px-2.5 py-1 rounded-lg bg-sand-100 text-olive-900 border border-sand-300 font-bold text-xs">原題庫第 38 題</span><span class="text-xs text-olive-600 font-bold">【陸軍步兵連、排作戰教範】</span></div><span id="q-status-15" class="text-xs font-medium px-2.5 py-1 rounded-lg bg-sand-100 text-gray-500 border border-sand-300">未作答</span></div><h3 class="text-base sm:text-lg font-black text-olive-950 leading-relaxed mb-4">適切管制部隊行動，運用哪些手段，秘匿連之行動，以減少連之危害？</h3><div class="space-y-2.5"><button type="button" id="opt-btn-15-A" onclick="selectOption(15, 'A')" class="w-full text-left p-3.5 sm:p-4 rounded-xl border border-sand-300 bg-sand-50 hover:bg-sand-100 hover:border-olive-500 text-gray-800 transition flex items-start gap-3 cursor-pointer"><span id="opt-circle-15-A" class="w-7 h-7 rounded-lg bg-white text-gray-700 border border-sand-300 font-bold text-sm flex items-center justify-center shrink-0 mt-0.5">A</span><span class="text-sm sm:text-base leading-relaxed font-medium pt-0.5">駐止間警戒。</span></button><button type="button" id="opt-btn-15-B" onclick="selectOption(15, 'B')" class="w-full text-left p-3.5 sm:p-4 rounded-xl border border-sand-300 bg-sand-50 hover:bg-sand-100 hover:border-olive-500 text-gray-800 transition flex items-start gap-3 cursor-pointer"><span id="opt-circle-15-B" class="w-7 h-7 rounded-lg bg-white text-gray-700 border border-sand-300 font-bold text-sm flex items-center justify-center shrink-0 mt-0.5">B</span><span class="text-sm sm:text-base leading-relaxed font-medium pt-0.5">陣中要務。</span></button><button type="button" id="opt-btn-15-C" onclick="selectOption(15, 'C')" class="w-full text-left p-3.5 sm:p-4 rounded-xl border border-sand-300 bg-sand-50 hover:bg-sand-100 hover:border-olive-500 text-gray-800 transition flex items-start gap-3 cursor-pointer"><span id="opt-circle-15-C" class="w-7 h-7 rounded-lg bg-white text-gray-700 border border-sand-300 font-bold text-sm flex items-center justify-center shrink-0 mt-0.5">C</span><span class="text-sm sm:text-base leading-relaxed font-medium pt-0.5">掩蔽、偽裝、疏散、夜間措施。</span></button><button type="button" id="opt-btn-15-D" onclick="selectOption(15, 'D')" class="w-full text-left p-3.5 sm:p-4 rounded-xl border border-sand-300 bg-sand-50 hover:bg-sand-100 hover:border-olive-500 text-gray-800 transition flex items-start gap-3 cursor-pointer"><span id="opt-circle-15-D" class="w-7 h-7 rounded-lg bg-white text-gray-700 border border-sand-300 font-bold text-sm flex items-center justify-center shrink-0 mt-0.5">D</span><span class="text-sm sm:text-base leading-relaxed font-medium pt-0.5">夜間搜索、警戒。</span></button></div></article><article id="question-card-16" class="rounded-2xl bg-white border-2 border-sand-300 p-4 sm:p-6 shadow-sm transition"><div class="flex items-center justify-between gap-2 mb-3"><div class="flex items-center gap-2 flex-wrap"><span class="px-2.5 py-1 rounded-lg bg-olive-800 text-gold-400 font-black text-xs sm:text-sm">第 17 題</span><span class="px-2.5 py-1 rounded-lg bg-sand-100 text-olive-900 border border-sand-300 font-bold text-xs">原題庫第 57 題</span><span class="text-xs text-olive-600 font-bold">【陸軍機械化步兵連作戰教範】</span></div><span id="q-status-16" class="text-xs font-medium px-2.5 py-1 rounded-lg bg-sand-100 text-gray-500 border border-sand-300">未作答</span></div><h3 class="text-base sm:text-lg font-black text-olive-950 leading-relaxed mb-4">連長受命後，依據敵情上級任務實施狀況分析、判斷，擬定初步行動方案需包含哪些事項何者正確？</h3><div class="space-y-2.5"><button type="button" id="opt-btn-16-A" onclick="selectOption(16, 'A')" class="w-full text-left p-3.5 sm:p-4 rounded-xl border border-sand-300 bg-sand-50 hover:bg-sand-100 hover:border-olive-500 text-gray-800 transition flex items-start gap-3 cursor-pointer"><span id="opt-circle-16-A" class="w-7 h-7 rounded-lg bg-white text-gray-700 border border-sand-300 font-bold text-sm flex items-center justify-center shrink-0 mt-0.5">A</span><span class="text-sm sm:text-base leading-relaxed font-medium pt-0.5">各行軍部隊編組。</span></button><button type="button" id="opt-btn-16-B" onclick="selectOption(16, 'B')" class="w-full text-left p-3.5 sm:p-4 rounded-xl border border-sand-300 bg-sand-50 hover:bg-sand-100 hover:border-olive-500 text-gray-800 transition flex items-start gap-3 cursor-pointer"><span id="opt-circle-16-B" class="w-7 h-7 rounded-lg bg-white text-gray-700 border border-sand-300 font-bold text-sm flex items-center justify-center shrink-0 mt-0.5">B</span><span class="text-sm sm:text-base leading-relaxed font-medium pt-0.5">戰鬥配置。</span></button><button type="button" id="opt-btn-16-C" onclick="selectOption(16, 'C')" class="w-full text-left p-3.5 sm:p-4 rounded-xl border border-sand-300 bg-sand-50 hover:bg-sand-100 hover:border-olive-500 text-gray-800 transition flex items-start gap-3 cursor-pointer"><span id="opt-circle-16-C" class="w-7 h-7 rounded-lg bg-white text-gray-700 border border-sand-300 font-bold text-sm flex items-center justify-center shrink-0 mt-0.5">C</span><span class="text-sm sm:text-base leading-relaxed font-medium pt-0.5">戰鬥隊形。</span></button><button type="button" id="opt-btn-16-D" onclick="selectOption(16, 'D')" class="w-full text-left p-3.5 sm:p-4 rounded-xl border border-sand-300 bg-sand-50 hover:bg-sand-100 hover:border-olive-500 text-gray-800 transition flex items-start gap-3 cursor-pointer"><span id="opt-circle-16-D" class="w-7 h-7 rounded-lg bg-white text-gray-700 border border-sand-300 font-bold text-sm flex items-center justify-center shrink-0 mt-0.5">D</span><span class="text-sm sm:text-base leading-relaxed font-medium pt-0.5">建制部隊運用。</span></button></div></article><article id="question-card-17" class="rounded-2xl bg-white border-2 border-sand-300 p-4 sm:p-6 shadow-sm transition"><div class="flex items-center justify-between gap-2 mb-3"><div class="flex items-center gap-2 flex-wrap"><span class="px-2.5 py-1 rounded-lg bg-olive-800 text-gold-400 font-black text-xs sm:text-sm">第 18 題</span><span class="px-2.5 py-1 rounded-lg bg-sand-100 text-olive-900 border border-sand-300 font-bold text-xs">原題庫第 47 題</span><span class="text-xs text-olive-600 font-bold">【陸軍步兵連、排作戰教範】</span></div><span id="q-status-17" class="text-xs font-medium px-2.5 py-1 rounded-lg bg-sand-100 text-gray-500 border border-sand-300">未作答</span></div><h3 class="text-base sm:text-lg font-black text-olive-950 leading-relaxed mb-4">戰鬥支援方式，下列何者正確？</h3><div class="space-y-2.5"><button type="button" id="opt-btn-17-A" onclick="selectOption(17, 'A')" class="w-full text-left p-3.5 sm:p-4 rounded-xl border border-sand-300 bg-sand-50 hover:bg-sand-100 hover:border-olive-500 text-gray-800 transition flex items-start gap-3 cursor-pointer"><span id="opt-circle-17-A" class="w-7 h-7 rounded-lg bg-white text-gray-700 border border-sand-300 font-bold text-sm flex items-center justify-center shrink-0 mt-0.5">A</span><span class="text-sm sm:text-base leading-relaxed font-medium pt-0.5">一般支援。</span></button><button type="button" id="opt-btn-17-B" onclick="selectOption(17, 'B')" class="w-full text-left p-3.5 sm:p-4 rounded-xl border border-sand-300 bg-sand-50 hover:bg-sand-100 hover:border-olive-500 text-gray-800 transition flex items-start gap-3 cursor-pointer"><span id="opt-circle-17-B" class="w-7 h-7 rounded-lg bg-white text-gray-700 border border-sand-300 font-bold text-sm flex items-center justify-center shrink-0 mt-0.5">B</span><span class="text-sm sm:text-base leading-relaxed font-medium pt-0.5">以上皆是。</span></button><button type="button" id="opt-btn-17-C" onclick="selectOption(17, 'C')" class="w-full text-left p-3.5 sm:p-4 rounded-xl border border-sand-300 bg-sand-50 hover:bg-sand-100 hover:border-olive-500 text-gray-800 transition flex items-start gap-3 cursor-pointer"><span id="opt-circle-17-C" class="w-7 h-7 rounded-lg bg-white text-gray-700 border border-sand-300 font-bold text-sm flex items-center justify-center shrink-0 mt-0.5">C</span><span class="text-sm sm:text-base leading-relaxed font-medium pt-0.5">直接支援。</span></button><button type="button" id="opt-btn-17-D" onclick="selectOption(17, 'D')" class="w-full text-left p-3.5 sm:p-4 rounded-xl border border-sand-300 bg-sand-50 hover:bg-sand-100 hover:border-olive-500 text-gray-800 transition flex items-start gap-3 cursor-pointer"><span id="opt-circle-17-D" class="w-7 h-7 rounded-lg bg-white text-gray-700 border border-sand-300 font-bold text-sm flex items-center justify-center shrink-0 mt-0.5">D</span><span class="text-sm sm:text-base leading-relaxed font-medium pt-0.5">配屬。</span></button></div></article><article id="question-card-18" class="rounded-2xl bg-white border-2 border-sand-300 p-4 sm:p-6 shadow-sm transition"><div class="flex items-center justify-between gap-2 mb-3"><div class="flex items-center gap-2 flex-wrap"><span class="px-2.5 py-1 rounded-lg bg-olive-800 text-gold-400 font-black text-xs sm:text-sm">第 19 題</span><span class="px-2.5 py-1 rounded-lg bg-sand-100 text-olive-900 border border-sand-300 font-bold text-xs">原題庫第 2 題</span><span class="text-xs text-olive-600 font-bold">【陸軍步兵連、排作戰教範】</span></div><span id="q-status-18" class="text-xs font-medium px-2.5 py-1 rounded-lg bg-sand-100 text-gray-500 border border-sand-300">未作答</span></div><h3 class="text-base sm:text-lg font-black text-olive-950 leading-relaxed mb-4">步兵排之火力骨幹，下列何者正確？</h3><div class="space-y-2.5"><button type="button" id="opt-btn-18-A" onclick="selectOption(18, 'A')" class="w-full text-left p-3.5 sm:p-4 rounded-xl border border-sand-300 bg-sand-50 hover:bg-sand-100 hover:border-olive-500 text-gray-800 transition flex items-start gap-3 cursor-pointer"><span id="opt-circle-18-A" class="w-7 h-7 rounded-lg bg-white text-gray-700 border border-sand-300 font-bold text-sm flex items-center justify-center shrink-0 mt-0.5">A</span><span class="text-sm sm:text-base leading-relaxed font-medium pt-0.5">火力班。</span></button><button type="button" id="opt-btn-18-B" onclick="selectOption(18, 'B')" class="w-full text-left p-3.5 sm:p-4 rounded-xl border border-sand-300 bg-sand-50 hover:bg-sand-100 hover:border-olive-500 text-gray-800 transition flex items-start gap-3 cursor-pointer"><span id="opt-circle-18-B" class="w-7 h-7 rounded-lg bg-white text-gray-700 border border-sand-300 font-bold text-sm flex items-center justify-center shrink-0 mt-0.5">B</span><span class="text-sm sm:text-base leading-relaxed font-medium pt-0.5">步兵班。</span></button><button type="button" id="opt-btn-18-C" onclick="selectOption(18, 'C')" class="w-full text-left p-3.5 sm:p-4 rounded-xl border border-sand-300 bg-sand-50 hover:bg-sand-100 hover:border-olive-500 text-gray-800 transition flex items-start gap-3 cursor-pointer"><span id="opt-circle-18-C" class="w-7 h-7 rounded-lg bg-white text-gray-700 border border-sand-300 font-bold text-sm flex items-center justify-center shrink-0 mt-0.5">C</span><span class="text-sm sm:text-base leading-relaxed font-medium pt-0.5">步兵組。</span></button><button type="button" id="opt-btn-18-D" onclick="selectOption(18, 'D')" class="w-full text-left p-3.5 sm:p-4 rounded-xl border border-sand-300 bg-sand-50 hover:bg-sand-100 hover:border-olive-500 text-gray-800 transition flex items-start gap-3 cursor-pointer"><span id="opt-circle-18-D" class="w-7 h-7 rounded-lg bg-white text-gray-700 border border-sand-300 font-bold text-sm flex items-center justify-center shrink-0 mt-0.5">D</span><span class="text-sm sm:text-base leading-relaxed font-medium pt-0.5">特戰班。</span></button></div></article><article id="question-card-19" class="rounded-2xl bg-white border-2 border-sand-300 p-4 sm:p-6 shadow-sm transition"><div class="flex items-center justify-between gap-2 mb-3"><div class="flex items-center gap-2 flex-wrap"><span class="px-2.5 py-1 rounded-lg bg-olive-800 text-gold-400 font-black text-xs sm:text-sm">第 20 題</span><span class="px-2.5 py-1 rounded-lg bg-sand-100 text-olive-900 border border-sand-300 font-bold text-xs">原題庫第 34 題</span><span class="text-xs text-olive-600 font-bold">【陸軍步兵連、排作戰教範】</span></div><span id="q-status-19" class="text-xs font-medium px-2.5 py-1 rounded-lg bg-sand-100 text-gray-500 border border-sand-300">未作答</span></div><h3 class="text-base sm:text-lg font-black text-olive-950 leading-relaxed mb-4">連派出之斥候，下列何種正確？</h3><div class="space-y-2.5"><button type="button" id="opt-btn-19-A" onclick="selectOption(19, 'A')" class="w-full text-left p-3.5 sm:p-4 rounded-xl border border-sand-300 bg-sand-50 hover:bg-sand-100 hover:border-olive-500 text-gray-800 transition flex items-start gap-3 cursor-pointer"><span id="opt-circle-19-A" class="w-7 h-7 rounded-lg bg-white text-gray-700 border border-sand-300 font-bold text-sm flex items-center justify-center shrink-0 mt-0.5">A</span><span class="text-sm sm:text-base leading-relaxed font-medium pt-0.5">聯繫斥候。</span></button><button type="button" id="opt-btn-19-B" onclick="selectOption(19, 'B')" class="w-full text-left p-3.5 sm:p-4 rounded-xl border border-sand-300 bg-sand-50 hover:bg-sand-100 hover:border-olive-500 text-gray-800 transition flex items-start gap-3 cursor-pointer"><span id="opt-circle-19-B" class="w-7 h-7 rounded-lg bg-white text-gray-700 border border-sand-300 font-bold text-sm flex items-center justify-center shrink-0 mt-0.5">B</span><span class="text-sm sm:text-base leading-relaxed font-medium pt-0.5">攻擊斥候。</span></button><button type="button" id="opt-btn-19-C" onclick="selectOption(19, 'C')" class="w-full text-left p-3.5 sm:p-4 rounded-xl border border-sand-300 bg-sand-50 hover:bg-sand-100 hover:border-olive-500 text-gray-800 transition flex items-start gap-3 cursor-pointer"><span id="opt-circle-19-C" class="w-7 h-7 rounded-lg bg-white text-gray-700 border border-sand-300 font-bold text-sm flex items-center justify-center shrink-0 mt-0.5">C</span><span class="text-sm sm:text-base leading-relaxed font-medium pt-0.5">警戒斥候。</span></button><button type="button" id="opt-btn-19-D" onclick="selectOption(19, 'D')" class="w-full text-left p-3.5 sm:p-4 rounded-xl border border-sand-300 bg-sand-50 hover:bg-sand-100 hover:border-olive-500 text-gray-800 transition flex items-start gap-3 cursor-pointer"><span id="opt-circle-19-D" class="w-7 h-7 rounded-lg bg-white text-gray-700 border border-sand-300 font-bold text-sm flex items-center justify-center shrink-0 mt-0.5">D</span><span class="text-sm sm:text-base leading-relaxed font-medium pt-0.5">防禦斥候。</span></button></div></article><article id="question-card-20" class="rounded-2xl bg-white border-2 border-sand-300 p-4 sm:p-6 shadow-sm transition"><div class="flex items-center justify-between gap-2 mb-3"><div class="flex items-center gap-2 flex-wrap"><span class="px-2.5 py-1 rounded-lg bg-olive-800 text-gold-400 font-black text-xs sm:text-sm">第 21 題</span><span class="px-2.5 py-1 rounded-lg bg-sand-100 text-olive-900 border border-sand-300 font-bold text-xs">原題庫第 14 題</span><span class="text-xs text-olive-600 font-bold">【陸軍機械化步兵連作戰教範】</span></div><span id="q-status-20" class="text-xs font-medium px-2.5 py-1 rounded-lg bg-sand-100 text-gray-500 border border-sand-300">未作答</span></div><h3 class="text-base sm:text-lg font-black text-olive-950 leading-relaxed mb-4">密集隊形為車輛車距需距多少公尺？</h3><div class="space-y-2.5"><button type="button" id="opt-btn-20-A" onclick="selectOption(20, 'A')" class="w-full text-left p-3.5 sm:p-4 rounded-xl border border-sand-300 bg-sand-50 hover:bg-sand-100 hover:border-olive-500 text-gray-800 transition flex items-start gap-3 cursor-pointer"><span id="opt-circle-20-A" class="w-7 h-7 rounded-lg bg-white text-gray-700 border border-sand-300 font-bold text-sm flex items-center justify-center shrink-0 mt-0.5">A</span><span class="text-sm sm:text-base leading-relaxed font-medium pt-0.5">40-50 公尺。</span></button><button type="button" id="opt-btn-20-B" onclick="selectOption(20, 'B')" class="w-full text-left p-3.5 sm:p-4 rounded-xl border border-sand-300 bg-sand-50 hover:bg-sand-100 hover:border-olive-500 text-gray-800 transition flex items-start gap-3 cursor-pointer"><span id="opt-circle-20-B" class="w-7 h-7 rounded-lg bg-white text-gray-700 border border-sand-300 font-bold text-sm flex items-center justify-center shrink-0 mt-0.5">B</span><span class="text-sm sm:text-base leading-relaxed font-medium pt-0.5">40-50 公尺。</span></button><button type="button" id="opt-btn-20-C" onclick="selectOption(20, 'C')" class="w-full text-left p-3.5 sm:p-4 rounded-xl border border-sand-300 bg-sand-50 hover:bg-sand-100 hover:border-olive-500 text-gray-800 transition flex items-start gap-3 cursor-pointer"><span id="opt-circle-20-C" class="w-7 h-7 rounded-lg bg-white text-gray-700 border border-sand-300 font-bold text-sm flex items-center justify-center shrink-0 mt-0.5">C</span><span class="text-sm sm:text-base leading-relaxed font-medium pt-0.5">30-50 公尺。</span></button><button type="button" id="opt-btn-20-D" onclick="selectOption(20, 'D')" class="w-full text-left p-3.5 sm:p-4 rounded-xl border border-sand-300 bg-sand-50 hover:bg-sand-100 hover:border-olive-500 text-gray-800 transition flex items-start gap-3 cursor-pointer"><span id="opt-circle-20-D" class="w-7 h-7 rounded-lg bg-white text-gray-700 border border-sand-300 font-bold text-sm flex items-center justify-center shrink-0 mt-0.5">D</span><span class="text-sm sm:text-base leading-relaxed font-medium pt-0.5">40-60 公尺。</span></button></div></article><article id="question-card-21" class="rounded-2xl bg-white border-2 border-sand-300 p-4 sm:p-6 shadow-sm transition"><div class="flex items-center justify-between gap-2 mb-3"><div class="flex items-center gap-2 flex-wrap"><span class="px-2.5 py-1 rounded-lg bg-olive-800 text-gold-400 font-black text-xs sm:text-sm">第 22 題</span><span class="px-2.5 py-1 rounded-lg bg-sand-100 text-olive-900 border border-sand-300 font-bold text-xs">原題庫第 97 題</span><span class="text-xs text-olive-600 font-bold">【陸軍機械化步兵連作戰教範】</span></div><span id="q-status-21" class="text-xs font-medium px-2.5 py-1 rounded-lg bg-sand-100 text-gray-500 border border-sand-300">未作答</span></div><h3 class="text-base sm:text-lg font-black text-olive-950 leading-relaxed mb-4">防空區分何者正確？</h3><div class="space-y-2.5"><button type="button" id="opt-btn-21-A" onclick="selectOption(21, 'A')" class="w-full text-left p-3.5 sm:p-4 rounded-xl border border-sand-300 bg-sand-50 hover:bg-sand-100 hover:border-olive-500 text-gray-800 transition flex items-start gap-3 cursor-pointer"><span id="opt-circle-21-A" class="w-7 h-7 rounded-lg bg-white text-gray-700 border border-sand-300 font-bold text-sm flex items-center justify-center shrink-0 mt-0.5">A</span><span class="text-sm sm:text-base leading-relaxed font-medium pt-0.5">部隊防空。</span></button><button type="button" id="opt-btn-21-B" onclick="selectOption(21, 'B')" class="w-full text-left p-3.5 sm:p-4 rounded-xl border border-sand-300 bg-sand-50 hover:bg-sand-100 hover:border-olive-500 text-gray-800 transition flex items-start gap-3 cursor-pointer"><span id="opt-circle-21-B" class="w-7 h-7 rounded-lg bg-white text-gray-700 border border-sand-300 font-bold text-sm flex items-center justify-center shrink-0 mt-0.5">B</span><span class="text-sm sm:text-base leading-relaxed font-medium pt-0.5">積極防空。</span></button><button type="button" id="opt-btn-21-C" onclick="selectOption(21, 'C')" class="w-full text-left p-3.5 sm:p-4 rounded-xl border border-sand-300 bg-sand-50 hover:bg-sand-100 hover:border-olive-500 text-gray-800 transition flex items-start gap-3 cursor-pointer"><span id="opt-circle-21-C" class="w-7 h-7 rounded-lg bg-white text-gray-700 border border-sand-300 font-bold text-sm flex items-center justify-center shrink-0 mt-0.5">C</span><span class="text-sm sm:text-base leading-relaxed font-medium pt-0.5">消極防空。</span></button></div></article><article id="question-card-22" class="rounded-2xl bg-white border-2 border-sand-300 p-4 sm:p-6 shadow-sm transition"><div class="flex items-center justify-between gap-2 mb-3"><div class="flex items-center gap-2 flex-wrap"><span class="px-2.5 py-1 rounded-lg bg-olive-800 text-gold-400 font-black text-xs sm:text-sm">第 23 題</span><span class="px-2.5 py-1 rounded-lg bg-sand-100 text-olive-900 border border-sand-300 font-bold text-xs">原題庫第 89 題</span><span class="text-xs text-olive-600 font-bold">【陸軍機械化步兵連作戰教範】</span></div><span id="q-status-22" class="text-xs font-medium px-2.5 py-1 rounded-lg bg-sand-100 text-gray-500 border border-sand-300">未作答</span></div><h3 class="text-base sm:text-lg font-black text-olive-950 leading-relaxed mb-4">攻擊時，應充分發揮機械化步兵連特性，以旺盛之企圖心，遂行機動殲敵，其基本要領何者為非？</h3><div class="space-y-2.5"><button type="button" id="opt-btn-22-A" onclick="selectOption(22, 'A')" class="w-full text-left p-3.5 sm:p-4 rounded-xl border border-sand-300 bg-sand-50 hover:bg-sand-100 hover:border-olive-500 text-gray-800 transition flex items-start gap-3 cursor-pointer"><span id="opt-circle-22-A" class="w-7 h-7 rounded-lg bg-white text-gray-700 border border-sand-300 font-bold text-sm flex items-center justify-center shrink-0 mt-0.5">A</span><span class="text-sm sm:text-base leading-relaxed font-medium pt-0.5">側面選點。</span></button><button type="button" id="opt-btn-22-B" onclick="selectOption(22, 'B')" class="w-full text-left p-3.5 sm:p-4 rounded-xl border border-sand-300 bg-sand-50 hover:bg-sand-100 hover:border-olive-500 text-gray-800 transition flex items-start gap-3 cursor-pointer"><span id="opt-circle-22-B" class="w-7 h-7 rounded-lg bg-white text-gray-700 border border-sand-300 font-bold text-sm flex items-center justify-center shrink-0 mt-0.5">B</span><span class="text-sm sm:text-base leading-relaxed font-medium pt-0.5">乘虛蹈隙。</span></button><button type="button" id="opt-btn-22-C" onclick="selectOption(22, 'C')" class="w-full text-left p-3.5 sm:p-4 rounded-xl border border-sand-300 bg-sand-50 hover:bg-sand-100 hover:border-olive-500 text-gray-800 transition flex items-start gap-3 cursor-pointer"><span id="opt-circle-22-C" class="w-7 h-7 rounded-lg bg-white text-gray-700 border border-sand-300 font-bold text-sm flex items-center justify-center shrink-0 mt-0.5">C</span><span class="text-sm sm:text-base leading-relaxed font-medium pt-0.5">迅速斷線。</span></button><button type="button" id="opt-btn-22-D" onclick="selectOption(22, 'D')" class="w-full text-left p-3.5 sm:p-4 rounded-xl border border-sand-300 bg-sand-50 hover:bg-sand-100 hover:border-olive-500 text-gray-800 transition flex items-start gap-3 cursor-pointer"><span id="opt-circle-22-D" class="w-7 h-7 rounded-lg bg-white text-gray-700 border border-sand-300 font-bold text-sm flex items-center justify-center shrink-0 mt-0.5">D</span><span class="text-sm sm:text-base leading-relaxed font-medium pt-0.5">正面交戰。</span></button></div></article><article id="question-card-23" class="rounded-2xl bg-white border-2 border-sand-300 p-4 sm:p-6 shadow-sm transition"><div class="flex items-center justify-between gap-2 mb-3"><div class="flex items-center gap-2 flex-wrap"><span class="px-2.5 py-1 rounded-lg bg-olive-800 text-gold-400 font-black text-xs sm:text-sm">第 24 題</span><span class="px-2.5 py-1 rounded-lg bg-sand-100 text-olive-900 border border-sand-300 font-bold text-xs">原題庫第 90 題</span><span class="text-xs text-olive-600 font-bold">【陸軍機械化步兵連作戰教範】</span></div><span id="q-status-23" class="text-xs font-medium px-2.5 py-1 rounded-lg bg-sand-100 text-gray-500 border border-sand-300">未作答</span></div><h3 class="text-base sm:text-lg font-black text-olive-950 leading-relaxed mb-4">下車戰鬥時機何者錯誤？</h3><div class="space-y-2.5"><button type="button" id="opt-btn-23-A" onclick="selectOption(23, 'A')" class="w-full text-left p-3.5 sm:p-4 rounded-xl border border-sand-300 bg-sand-50 hover:bg-sand-100 hover:border-olive-500 text-gray-800 transition flex items-start gap-3 cursor-pointer"><span id="opt-circle-23-A" class="w-7 h-7 rounded-lg bg-white text-gray-700 border border-sand-300 font-bold text-sm flex items-center justify-center shrink-0 mt-0.5">A</span><span class="text-sm sm:text-base leading-relaxed font-medium pt-0.5">敵火對機砲戰鬥車產生危害，無法乘車前進時。</span></button><button type="button" id="opt-btn-23-B" onclick="selectOption(23, 'B')" class="w-full text-left p-3.5 sm:p-4 rounded-xl border border-sand-300 bg-sand-50 hover:bg-sand-100 hover:border-olive-500 text-gray-800 transition flex items-start gap-3 cursor-pointer"><span id="opt-circle-23-B" class="w-7 h-7 rounded-lg bg-white text-gray-700 border border-sand-300 font-bold text-sm flex items-center justify-center shrink-0 mt-0.5">B</span><span class="text-sm sm:text-base leading-relaxed font-medium pt-0.5">地形限制乘車攻擊時。</span></button><button type="button" id="opt-btn-23-C" onclick="selectOption(23, 'C')" class="w-full text-left p-3.5 sm:p-4 rounded-xl border border-sand-300 bg-sand-50 hover:bg-sand-100 hover:border-olive-500 text-gray-800 transition flex items-start gap-3 cursor-pointer"><span id="opt-circle-23-C" class="w-7 h-7 rounded-lg bg-white text-gray-700 border border-sand-300 font-bold text-sm flex items-center justify-center shrink-0 mt-0.5">C</span><span class="text-sm sm:text-base leading-relaxed font-medium pt-0.5">地形通行良好。</span></button><button type="button" id="opt-btn-23-D" onclick="selectOption(23, 'D')" class="w-full text-left p-3.5 sm:p-4 rounded-xl border border-sand-300 bg-sand-50 hover:bg-sand-100 hover:border-olive-500 text-gray-800 transition flex items-start gap-3 cursor-pointer"><span id="opt-circle-23-D" class="w-7 h-7 rounded-lg bg-white text-gray-700 border border-sand-300 font-bold text-sm flex items-center justify-center shrink-0 mt-0.5">D</span><span class="text-sm sm:text-base leading-relaxed font-medium pt-0.5">清除反甲車障礙物，或清除敵戰防武器時。</span></button></div></article><article id="question-card-24" class="rounded-2xl bg-white border-2 border-sand-300 p-4 sm:p-6 shadow-sm transition"><div class="flex items-center justify-between gap-2 mb-3"><div class="flex items-center gap-2 flex-wrap"><span class="px-2.5 py-1 rounded-lg bg-olive-800 text-gold-400 font-black text-xs sm:text-sm">第 25 題</span><span class="px-2.5 py-1 rounded-lg bg-sand-100 text-olive-900 border border-sand-300 font-bold text-xs">原題庫第 100 題</span><span class="text-xs text-olive-600 font-bold">【陸軍機械化步兵連作戰教範】</span></div><span id="q-status-24" class="text-xs font-medium px-2.5 py-1 rounded-lg bg-sand-100 text-gray-500 border border-sand-300">未作答</span></div><h3 class="text-base sm:text-lg font-black text-olive-950 leading-relaxed mb-4">疏散隊形車輛間隔車距幾公尺？</h3><div class="space-y-2.5"><button type="button" id="opt-btn-24-A" onclick="selectOption(24, 'A')" class="w-full text-left p-3.5 sm:p-4 rounded-xl border border-sand-300 bg-sand-50 hover:bg-sand-100 hover:border-olive-500 text-gray-800 transition flex items-start gap-3 cursor-pointer"><span id="opt-circle-24-A" class="w-7 h-7 rounded-lg bg-white text-gray-700 border border-sand-300 font-bold text-sm flex items-center justify-center shrink-0 mt-0.5">A</span><span class="text-sm sm:text-base leading-relaxed font-medium pt-0.5">40-50 公尺。</span></button><button type="button" id="opt-btn-24-B" onclick="selectOption(24, 'B')" class="w-full text-left p-3.5 sm:p-4 rounded-xl border border-sand-300 bg-sand-50 hover:bg-sand-100 hover:border-olive-500 text-gray-800 transition flex items-start gap-3 cursor-pointer"><span id="opt-circle-24-B" class="w-7 h-7 rounded-lg bg-white text-gray-700 border border-sand-300 font-bold text-sm flex items-center justify-center shrink-0 mt-0.5">B</span><span class="text-sm sm:text-base leading-relaxed font-medium pt-0.5">40-50 公尺。</span></button><button type="button" id="opt-btn-24-C" onclick="selectOption(24, 'C')" class="w-full text-left p-3.5 sm:p-4 rounded-xl border border-sand-300 bg-sand-50 hover:bg-sand-100 hover:border-olive-500 text-gray-800 transition flex items-start gap-3 cursor-pointer"><span id="opt-circle-24-C" class="w-7 h-7 rounded-lg bg-white text-gray-700 border border-sand-300 font-bold text-sm flex items-center justify-center shrink-0 mt-0.5">C</span><span class="text-sm sm:text-base leading-relaxed font-medium pt-0.5">80-100 公尺。</span></button><button type="button" id="opt-btn-24-D" onclick="selectOption(24, 'D')" class="w-full text-left p-3.5 sm:p-4 rounded-xl border border-sand-300 bg-sand-50 hover:bg-sand-100 hover:border-olive-500 text-gray-800 transition flex items-start gap-3 cursor-pointer"><span id="opt-circle-24-D" class="w-7 h-7 rounded-lg bg-white text-gray-700 border border-sand-300 font-bold text-sm flex items-center justify-center shrink-0 mt-0.5">D</span><span class="text-sm sm:text-base leading-relaxed font-medium pt-0.5">40-60 公尺。</span></button></div></article><article id="question-card-25" class="rounded-2xl bg-white border-2 border-sand-300 p-4 sm:p-6 shadow-sm transition"><div class="flex items-center justify-between gap-2 mb-3"><div class="flex items-center gap-2 flex-wrap"><span class="px-2.5 py-1 rounded-lg bg-olive-800 text-gold-400 font-black text-xs sm:text-sm">第 26 題</span><span class="px-2.5 py-1 rounded-lg bg-sand-100 text-olive-900 border border-sand-300 font-bold text-xs">原題庫第 55 題</span><span class="text-xs text-olive-600 font-bold">【陸軍機械化步兵連作戰教範】</span></div><span id="q-status-25" class="text-xs font-medium px-2.5 py-1 rounded-lg bg-sand-100 text-gray-500 border border-sand-300">未作答</span></div><h3 class="text-base sm:text-lg font-black text-olive-950 leading-relaxed mb-4">受領任務實施步驟為何？</h3><div class="space-y-2.5"><button type="button" id="opt-btn-25-A" onclick="selectOption(25, 'A')" class="w-full text-left p-3.5 sm:p-4 rounded-xl border border-sand-300 bg-sand-50 hover:bg-sand-100 hover:border-olive-500 text-gray-800 transition flex items-start gap-3 cursor-pointer"><span id="opt-circle-25-A" class="w-7 h-7 rounded-lg bg-white text-gray-700 border border-sand-300 font-bold text-sm flex items-center justify-center shrink-0 mt-0.5">A</span><span class="text-sm sm:text-base leading-relaxed font-medium pt-0.5">確實瞭解敵情。</span></button><button type="button" id="opt-btn-25-B" onclick="selectOption(25, 'B')" class="w-full text-left p-3.5 sm:p-4 rounded-xl border border-sand-300 bg-sand-50 hover:bg-sand-100 hover:border-olive-500 text-gray-800 transition flex items-start gap-3 cursor-pointer"><span id="opt-circle-25-B" class="w-7 h-7 rounded-lg bg-white text-gray-700 border border-sand-300 font-bold text-sm flex items-center justify-center shrink-0 mt-0.5">B</span><span class="text-sm sm:text-base leading-relaxed font-medium pt-0.5">確實瞭解任務。</span></button><button type="button" id="opt-btn-25-C" onclick="selectOption(25, 'C')" class="w-full text-left p-3.5 sm:p-4 rounded-xl border border-sand-300 bg-sand-50 hover:bg-sand-100 hover:border-olive-500 text-gray-800 transition flex items-start gap-3 cursor-pointer"><span id="opt-circle-25-C" class="w-7 h-7 rounded-lg bg-white text-gray-700 border border-sand-300 font-bold text-sm flex items-center justify-center shrink-0 mt-0.5">C</span><span class="text-sm sm:text-base leading-relaxed font-medium pt-0.5">擬定初步作戰計畫。</span></button><button type="button" id="opt-btn-25-D" onclick="selectOption(25, 'D')" class="w-full text-left p-3.5 sm:p-4 rounded-xl border border-sand-300 bg-sand-50 hover:bg-sand-100 hover:border-olive-500 text-gray-800 transition flex items-start gap-3 cursor-pointer"><span id="opt-circle-25-D" class="w-7 h-7 rounded-lg bg-white text-gray-700 border border-sand-300 font-bold text-sm flex items-center justify-center shrink-0 mt-0.5">D</span><span class="text-sm sm:text-base leading-relaxed font-medium pt-0.5">分析作戰態勢。</span></button></div></article><article id="question-card-26" class="rounded-2xl bg-white border-2 border-sand-300 p-4 sm:p-6 shadow-sm transition"><div class="flex items-center justify-between gap-2 mb-3"><div class="flex items-center gap-2 flex-wrap"><span class="px-2.5 py-1 rounded-lg bg-olive-800 text-gold-400 font-black text-xs sm:text-sm">第 27 題</span><span class="px-2.5 py-1 rounded-lg bg-sand-100 text-olive-900 border border-sand-300 font-bold text-xs">原題庫第 88 題</span><span class="text-xs text-olive-600 font-bold">【陸軍機械化步兵連作戰教範】</span></div><span id="q-status-26" class="text-xs font-medium px-2.5 py-1 rounded-lg bg-sand-100 text-gray-500 border border-sand-300">未作答</span></div><h3 class="text-base sm:text-lg font-black text-olive-950 leading-relaxed mb-4">攻擊階段何者為非？</h3><div class="space-y-2.5"><button type="button" id="opt-btn-26-A" onclick="selectOption(26, 'A')" class="w-full text-left p-3.5 sm:p-4 rounded-xl border border-sand-300 bg-sand-50 hover:bg-sand-100 hover:border-olive-500 text-gray-800 transition flex items-start gap-3 cursor-pointer"><span id="opt-circle-26-A" class="w-7 h-7 rounded-lg bg-white text-gray-700 border border-sand-300 font-bold text-sm flex items-center justify-center shrink-0 mt-0.5">A</span><span class="text-sm sm:text-base leading-relaxed font-medium pt-0.5">攻擊準備。</span></button><button type="button" id="opt-btn-26-B" onclick="selectOption(26, 'B')" class="w-full text-left p-3.5 sm:p-4 rounded-xl border border-sand-300 bg-sand-50 hover:bg-sand-100 hover:border-olive-500 text-gray-800 transition flex items-start gap-3 cursor-pointer"><span id="opt-circle-26-B" class="w-7 h-7 rounded-lg bg-white text-gray-700 border border-sand-300 font-bold text-sm flex items-center justify-center shrink-0 mt-0.5">B</span><span class="text-sm sm:text-base leading-relaxed font-medium pt-0.5">行軍運動。</span></button><button type="button" id="opt-btn-26-C" onclick="selectOption(26, 'C')" class="w-full text-left p-3.5 sm:p-4 rounded-xl border border-sand-300 bg-sand-50 hover:bg-sand-100 hover:border-olive-500 text-gray-800 transition flex items-start gap-3 cursor-pointer"><span id="opt-circle-26-C" class="w-7 h-7 rounded-lg bg-white text-gray-700 border border-sand-300 font-bold text-sm flex items-center justify-center shrink-0 mt-0.5">C</span><span class="text-sm sm:text-base leading-relaxed font-medium pt-0.5">攻擊實施。</span></button><button type="button" id="opt-btn-26-D" onclick="selectOption(26, 'D')" class="w-full text-left p-3.5 sm:p-4 rounded-xl border border-sand-300 bg-sand-50 hover:bg-sand-100 hover:border-olive-500 text-gray-800 transition flex items-start gap-3 cursor-pointer"><span id="opt-circle-26-D" class="w-7 h-7 rounded-lg bg-white text-gray-700 border border-sand-300 font-bold text-sm flex items-center justify-center shrink-0 mt-0.5">D</span><span class="text-sm sm:text-base leading-relaxed font-medium pt-0.5">接敵運動。</span></button></div></article><article id="question-card-27" class="rounded-2xl bg-white border-2 border-sand-300 p-4 sm:p-6 shadow-sm transition"><div class="flex items-center justify-between gap-2 mb-3"><div class="flex items-center gap-2 flex-wrap"><span class="px-2.5 py-1 rounded-lg bg-olive-800 text-gold-400 font-black text-xs sm:text-sm">第 28 題</span><span class="px-2.5 py-1 rounded-lg bg-sand-100 text-olive-900 border border-sand-300 font-bold text-xs">原題庫第 41 題</span><span class="text-xs text-olive-600 font-bold">【陸軍步兵連、排作戰教範】</span></div><span id="q-status-27" class="text-xs font-medium px-2.5 py-1 rounded-lg bg-sand-100 text-gray-500 border border-sand-300">未作答</span></div><h3 class="text-base sm:text-lg font-black text-olive-950 leading-relaxed mb-4">攻擊基本方式何者為非？</h3><div class="space-y-2.5"><button type="button" id="opt-btn-27-A" onclick="selectOption(27, 'A')" class="w-full text-left p-3.5 sm:p-4 rounded-xl border border-sand-300 bg-sand-50 hover:bg-sand-100 hover:border-olive-500 text-gray-800 transition flex items-start gap-3 cursor-pointer"><span id="opt-circle-27-A" class="w-7 h-7 rounded-lg bg-white text-gray-700 border border-sand-300 font-bold text-sm flex items-center justify-center shrink-0 mt-0.5">A</span><span class="text-sm sm:text-base leading-relaxed font-medium pt-0.5">包圍。</span></button><button type="button" id="opt-btn-27-B" onclick="selectOption(27, 'B')" class="w-full text-left p-3.5 sm:p-4 rounded-xl border border-sand-300 bg-sand-50 hover:bg-sand-100 hover:border-olive-500 text-gray-800 transition flex items-start gap-3 cursor-pointer"><span id="opt-circle-27-B" class="w-7 h-7 rounded-lg bg-white text-gray-700 border border-sand-300 font-bold text-sm flex items-center justify-center shrink-0 mt-0.5">B</span><span class="text-sm sm:text-base leading-relaxed font-medium pt-0.5">迂迴。</span></button><button type="button" id="opt-btn-27-C" onclick="selectOption(27, 'C')" class="w-full text-left p-3.5 sm:p-4 rounded-xl border border-sand-300 bg-sand-50 hover:bg-sand-100 hover:border-olive-500 text-gray-800 transition flex items-start gap-3 cursor-pointer"><span id="opt-circle-27-C" class="w-7 h-7 rounded-lg bg-white text-gray-700 border border-sand-300 font-bold text-sm flex items-center justify-center shrink-0 mt-0.5">C</span><span class="text-sm sm:text-base leading-relaxed font-medium pt-0.5">奇襲。</span></button><button type="button" id="opt-btn-27-D" onclick="selectOption(27, 'D')" class="w-full text-left p-3.5 sm:p-4 rounded-xl border border-sand-300 bg-sand-50 hover:bg-sand-100 hover:border-olive-500 text-gray-800 transition flex items-start gap-3 cursor-pointer"><span id="opt-circle-27-D" class="w-7 h-7 rounded-lg bg-white text-gray-700 border border-sand-300 font-bold text-sm flex items-center justify-center shrink-0 mt-0.5">D</span><span class="text-sm sm:text-base leading-relaxed font-medium pt-0.5">正面。</span></button></div></article><article id="question-card-28" class="rounded-2xl bg-white border-2 border-sand-300 p-4 sm:p-6 shadow-sm transition"><div class="flex items-center justify-between gap-2 mb-3"><div class="flex items-center gap-2 flex-wrap"><span class="px-2.5 py-1 rounded-lg bg-olive-800 text-gold-400 font-black text-xs sm:text-sm">第 29 題</span><span class="px-2.5 py-1 rounded-lg bg-sand-100 text-olive-900 border border-sand-300 font-bold text-xs">原題庫第 9 題</span><span class="text-xs text-olive-600 font-bold">【陸軍步兵連、排作戰教範】</span></div><span id="q-status-28" class="text-xs font-medium px-2.5 py-1 rounded-lg bg-sand-100 text-gray-500 border border-sand-300">未作答</span></div><h3 class="text-base sm:text-lg font-black text-olive-950 leading-relaxed mb-4">攻擊時，連長可運用管制手段，下列何者正確？</h3><div class="space-y-2.5"><button type="button" id="opt-btn-28-A" onclick="selectOption(28, 'A')" class="w-full text-left p-3.5 sm:p-4 rounded-xl border border-sand-300 bg-sand-50 hover:bg-sand-100 hover:border-olive-500 text-gray-800 transition flex items-start gap-3 cursor-pointer"><span id="opt-circle-28-A" class="w-7 h-7 rounded-lg bg-white text-gray-700 border border-sand-300 font-bold text-sm flex items-center justify-center shrink-0 mt-0.5">A</span><span class="text-sm sm:text-base leading-relaxed font-medium pt-0.5">防禦陣地。</span></button><button type="button" id="opt-btn-28-B" onclick="selectOption(28, 'B')" class="w-full text-left p-3.5 sm:p-4 rounded-xl border border-sand-300 bg-sand-50 hover:bg-sand-100 hover:border-olive-500 text-gray-800 transition flex items-start gap-3 cursor-pointer"><span id="opt-circle-28-B" class="w-7 h-7 rounded-lg bg-white text-gray-700 border border-sand-300 font-bold text-sm flex items-center justify-center shrink-0 mt-0.5">B</span><span class="text-sm sm:text-base leading-relaxed font-medium pt-0.5">攻擊位置。</span></button><button type="button" id="opt-btn-28-C" onclick="selectOption(28, 'C')" class="w-full text-left p-3.5 sm:p-4 rounded-xl border border-sand-300 bg-sand-50 hover:bg-sand-100 hover:border-olive-500 text-gray-800 transition flex items-start gap-3 cursor-pointer"><span id="opt-circle-28-C" class="w-7 h-7 rounded-lg bg-white text-gray-700 border border-sand-300 font-bold text-sm flex items-center justify-center shrink-0 mt-0.5">C</span><span class="text-sm sm:text-base leading-relaxed font-medium pt-0.5">攻擊發起線。</span></button><button type="button" id="opt-btn-28-D" onclick="selectOption(28, 'D')" class="w-full text-left p-3.5 sm:p-4 rounded-xl border border-sand-300 bg-sand-50 hover:bg-sand-100 hover:border-olive-500 text-gray-800 transition flex items-start gap-3 cursor-pointer"><span id="opt-circle-28-D" class="w-7 h-7 rounded-lg bg-white text-gray-700 border border-sand-300 font-bold text-sm flex items-center justify-center shrink-0 mt-0.5">D</span><span class="text-sm sm:text-base leading-relaxed font-medium pt-0.5">管制線。</span></button></div></article><article id="question-card-29" class="rounded-2xl bg-white border-2 border-sand-300 p-4 sm:p-6 shadow-sm transition"><div class="flex items-center justify-between gap-2 mb-3"><div class="flex items-center gap-2 flex-wrap"><span class="px-2.5 py-1 rounded-lg bg-olive-800 text-gold-400 font-black text-xs sm:text-sm">第 30 題</span><span class="px-2.5 py-1 rounded-lg bg-sand-100 text-olive-900 border border-sand-300 font-bold text-xs">原題庫第 85 題</span><span class="text-xs text-olive-600 font-bold">【陸軍機械化步兵連作戰教範】</span></div><span id="q-status-29" class="text-xs font-medium px-2.5 py-1 rounded-lg bg-sand-100 text-gray-500 border border-sand-300">未作答</span></div><h3 class="text-base sm:text-lg font-black text-olive-950 leading-relaxed mb-4">行軍依速度區分何者正確。</h3><div class="space-y-2.5"><button type="button" id="opt-btn-29-A" onclick="selectOption(29, 'A')" class="w-full text-left p-3.5 sm:p-4 rounded-xl border border-sand-300 bg-sand-50 hover:bg-sand-100 hover:border-olive-500 text-gray-800 transition flex items-start gap-3 cursor-pointer"><span id="opt-circle-29-A" class="w-7 h-7 rounded-lg bg-white text-gray-700 border border-sand-300 font-bold text-sm flex items-center justify-center shrink-0 mt-0.5">A</span><span class="text-sm sm:text-base leading-relaxed font-medium pt-0.5">戰術行軍。</span></button><button type="button" id="opt-btn-29-B" onclick="selectOption(29, 'B')" class="w-full text-left p-3.5 sm:p-4 rounded-xl border border-sand-300 bg-sand-50 hover:bg-sand-100 hover:border-olive-500 text-gray-800 transition flex items-start gap-3 cursor-pointer"><span id="opt-circle-29-B" class="w-7 h-7 rounded-lg bg-white text-gray-700 border border-sand-300 font-bold text-sm flex items-center justify-center shrink-0 mt-0.5">B</span><span class="text-sm sm:text-base leading-relaxed font-medium pt-0.5">行政行軍。</span></button><button type="button" id="opt-btn-29-C" onclick="selectOption(29, 'C')" class="w-full text-left p-3.5 sm:p-4 rounded-xl border border-sand-300 bg-sand-50 hover:bg-sand-100 hover:border-olive-500 text-gray-800 transition flex items-start gap-3 cursor-pointer"><span id="opt-circle-29-C" class="w-7 h-7 rounded-lg bg-white text-gray-700 border border-sand-300 font-bold text-sm flex items-center justify-center shrink-0 mt-0.5">C</span><span class="text-sm sm:text-base leading-relaxed font-medium pt-0.5">急行軍。</span></button><button type="button" id="opt-btn-29-D" onclick="selectOption(29, 'D')" class="w-full text-left p-3.5 sm:p-4 rounded-xl border border-sand-300 bg-sand-50 hover:bg-sand-100 hover:border-olive-500 text-gray-800 transition flex items-start gap-3 cursor-pointer"><span id="opt-circle-29-D" class="w-7 h-7 rounded-lg bg-white text-gray-700 border border-sand-300 font-bold text-sm flex items-center justify-center shrink-0 mt-0.5">D</span><span class="text-sm sm:text-base leading-relaxed font-medium pt-0.5">戰鬥行軍。</span></button></div></article></section>
+    <section id="questions-container" class="space-y-4 sm:space-y-5"></section>
 
     <!-- 底部交卷操作區 -->
     <section id="submit-section" class="pt-2 pb-10">
       <div class="rounded-2xl bg-white border-2 border-olive-800/20 p-5 sm:p-6 flex flex-col sm:flex-row items-center justify-between gap-4 shadow-md">
         <div class="text-center sm:text-left">
           <p class="text-base font-black text-olive-900">已完成作答檢查？</p>
-          <p id="submit-hint" class="text-xs sm:text-sm text-gray-600 mt-0.5">尚有 <span class="text-gold-600 font-bold">30</span> 題未作答，交卷後系統將立即批改並顯示錯題解析。</p>
+          <p id="submit-hint" class="text-xs sm:text-sm text-gray-600 mt-0.5">尚有 <span class="text-gold-600 font-bold">30</span> 題未作答，交卷後系統將自動記錄戰績並更新錯題加權。</p>
         </div>
         <button type="button" onclick="handleSubmitQuiz()" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-8 py-3.5 rounded-xl bg-olive-800 hover:bg-olive-700 active:scale-95 text-white font-black text-base border-b-4 border-olive-950 shadow-lg transition cursor-pointer">
           <svg class="w-5 h-5 text-gold-400" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
@@ -257,8 +309,89 @@
 
   <!-- 頁尾 -->
   <footer class="border-t border-sand-300 bg-sand-200/70 py-4 px-4 text-center text-xs text-gray-600 font-medium">
-    陸軍步兵訓練指揮部 士官長正規班「兵科準則」線上刷題系統（完整收錄 100 題 • 支援手機與電腦離線練習）
+    陸軍步兵訓練指揮部 士官長正規班「兵科準則」線上刷題系統（支援測驗紀錄追蹤、錯題加權抽考、選項隨機洗牌與客製題數）
   </footer>
+
+  <!-- 測驗紀錄與錯題統計互動視窗 -->
+  <div id="history-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-3 sm:p-4 bg-black/75 backdrop-blur-xs overflow-y-auto">
+    <div class="bg-white border-2 border-olive-800 rounded-2xl max-w-3xl w-full p-4 sm:p-6 shadow-2xl space-y-5 my-auto max-h-[90vh] flex flex-col">
+      <!-- 視窗標頭 -->
+      <div class="flex items-center justify-between border-b border-sand-200 pb-3 shrink-0">
+        <div class="flex items-center gap-2.5">
+          <div class="w-9 h-9 rounded-xl bg-olive-800 flex items-center justify-center text-gold-400">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"></path>
+            </svg>
+          </div>
+          <div>
+            <h3 class="text-lg font-black text-olive-900">歷次測驗戰績與錯題分析</h3>
+            <p class="text-xs text-gray-500">紀錄儲存於本機瀏覽器，錯題將自動提高後續抽考出現機率</p>
+          </div>
+        </div>
+        <button type="button" onclick="closeHistoryModal()" class="text-gray-500 hover:text-gray-900 p-1.5 rounded-lg cursor-pointer">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"></path>
+          </svg>
+        </button>
+      </div>
+
+      <!-- 總體統計指標 -->
+      <div class="grid grid-cols-2 sm:grid-cols-4 gap-2.5 shrink-0">
+        <div class="bg-sand-100 border border-sand-300 rounded-xl p-3 text-center">
+          <div class="text-[11px] font-bold text-gray-500">累計測驗次數</div>
+          <div id="hist-stat-attempts" class="text-xl font-black text-olive-900 mt-0.5">0 次</div>
+        </div>
+        <div class="bg-sand-100 border border-sand-300 rounded-xl p-3 text-center">
+          <div class="text-[11px] font-bold text-gray-500">平均測驗成績</div>
+          <div id="hist-stat-avg" class="text-xl font-black text-gold-600 mt-0.5">-- 分</div>
+        </div>
+        <div class="bg-sand-100 border border-sand-300 rounded-xl p-3 text-center">
+          <div class="text-[11px] font-bold text-gray-500">歷史最高成績</div>
+          <div id="hist-stat-best" class="text-xl font-black text-emerald-700 mt-0.5">-- 分</div>
+        </div>
+        <div class="bg-sand-100 border border-sand-300 rounded-xl p-3 text-center">
+          <div class="text-[11px] font-bold text-gray-500">待加強錯題總數</div>
+          <div id="hist-stat-weak" class="text-xl font-black text-rose-600 mt-0.5">0 題</div>
+        </div>
+      </div>
+
+      <!-- 可捲動內容區：高頻錯題排行 + 歷次測驗明細 -->
+      <div class="flex-1 overflow-y-auto space-y-4 pr-1">
+        <!-- 區塊 A：高頻錯題加權清單 -->
+        <div id="frequent-errors-box" class="hidden rounded-xl bg-rose-50/70 border border-rose-200 p-3.5 space-y-2.5">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <div class="flex items-center gap-1.5">
+              <span class="w-2 h-2 rounded-full bg-rose-600"></span>
+              <h4 class="text-xs sm:text-sm font-black text-rose-900">歷史經常錯誤題目（已自動提高抽考機率）</h4>
+            </div>
+            <button type="button" onclick="startAllHistoricalWeakQuiz()" class="px-3 py-1.5 rounded-lg bg-rose-600 hover:bg-rose-500 text-white font-bold text-xs shadow-xs transition cursor-pointer">
+              一鍵重測所有歷史錯題
+            </button>
+          </div>
+          <div id="frequent-errors-list" class="space-y-1.5 max-h-40 overflow-y-auto pr-1"></div>
+        </div>
+
+        <!-- 區塊 B：歷次測驗時間軸紀錄 -->
+        <div class="space-y-2">
+          <h4 class="text-xs sm:text-sm font-black text-olive-900 flex items-center gap-1.5">
+            <span class="w-2 h-2 rounded-full bg-olive-700"></span>
+            <span>測驗歷史明細</span>
+          </h4>
+          <div id="history-records-list" class="space-y-2.5"></div>
+        </div>
+      </div>
+
+      <!-- 底部操作列 -->
+      <div class="pt-3 border-t border-sand-200 flex items-center justify-between gap-3 shrink-0">
+        <button type="button" onclick="confirmClearHistory()" class="px-3.5 py-2 rounded-xl bg-rose-100 hover:bg-rose-200 text-rose-800 font-bold text-xs transition cursor-pointer">
+          清除全部紀錄與權重
+        </button>
+        <button type="button" onclick="closeHistoryModal()" class="px-5 py-2 rounded-xl bg-olive-800 hover:bg-olive-700 text-white font-black text-xs sm:text-sm transition cursor-pointer">
+          關閉視窗
+        </button>
+      </div>
+    </div>
+  </div>
 
   <!-- 自訂確認互動視窗 (取代原生 confirm/alert) -->
   <div id="custom-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-black/70 backdrop-blur-xs">
@@ -276,7 +409,7 @@
       </p>
       <div class="flex items-center justify-end gap-3">
         <button type="button" onclick="closeModal()" class="px-4 py-2.5 rounded-xl bg-sand-200 hover:bg-sand-300 text-gray-800 font-bold text-sm transition cursor-pointer">
-          返回繼續作答
+          返回繼續
         </button>
         <button type="button" id="modal-confirm-btn" class="px-5 py-2.5 rounded-xl bg-olive-800 hover:bg-olive-700 text-white font-black text-sm shadow transition cursor-pointer">
           確定執行
@@ -313,8 +446,7 @@
 
         <input type="text" id="share-url-input" oninput="updateShareInvitePreview()" placeholder="若處於預覽視窗，請在此貼上瀏覽器分享網址..." class="w-full px-3 py-2 rounded-xl bg-sand-50 border border-sand-300 focus:border-olive-700 focus:outline-none text-xs text-olive-900 font-mono">
 
-        <div class="bg-sand-100 border border-sand-300 rounded-xl p-3 text-xs text-gray-800 leading-relaxed select-all whitespace-pre-line" id="share-invite-preview">【陸軍步兵訓練指揮部｜士官長正規班「兵科準則」線上刷題】收錄完整 100 題選擇題庫，支援隨機抽測 30 題與交卷自動批改！同袍們一起來練題吧：
-（請將分享連結貼入上方網址欄位，或直接點開群組中的離線刷題 .html 檔案練習）</div>
+        <div class="bg-sand-100 border border-sand-300 rounded-xl p-3 text-xs text-gray-800 leading-relaxed select-all whitespace-pre-line" id="share-invite-preview"></div>
 
         <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
           <button type="button" onclick="copyShareInvite()" class="w-full inline-flex items-center justify-center gap-1.5 px-3.5 py-2.5 rounded-xl bg-olive-800 hover:bg-olive-700 active:scale-95 text-white font-bold text-xs sm:text-sm shadow transition cursor-pointer">
@@ -324,7 +456,7 @@
             <span>一鍵複製邀請文案與網址</span>
           </button>
 
-          <a id="line-share-anchor" href="https://line.me/R/msg/text/?%E3%80%90%E9%99%B8%E8%BB%8D%E6%AD%A5%E5%85%B5%E8%A8%93%E7%B7%B4%E6%8C%87%E6%8F%AE%E9%83%A8%EF%BD%9C%E5%A3%AB%E5%AE%98%E9%95%B7%E6%AD%A3%E8%A6%8F%E7%8F%AD%E3%80%8C%E5%85%B5%E7%A7%91%E6%BA%96%E5%89%87%E3%80%8D%E7%B7%9A%E4%B8%8A%E5%88%B7%E9%A1%8C%E3%80%91%E6%94%B6%E9%8C%84%E5%AE%8C%E6%95%B4%20100%20%E9%A1%8C%E9%81%B8%E6%93%87%E9%A1%8C%E5%BA%AB%EF%BC%8C%E6%94%AF%E6%8F%B4%E9%9A%A8%E6%A9%9F%E6%8A%BD%E6%B8%AC%2030%20%E9%A1%8C%E8%88%87%E4%BA%A4%E5%8D%B7%E8%87%AA%E5%8B%95%E6%89%B9%E6%94%B9%EF%BC%81%E5%90%8C%E8%A2%8D%E5%80%91%E4%B8%80%E8%B5%B7%E4%BE%86%E7%B7%B4%E9%A1%8C%E5%90%A7%EF%BC%9A%0A%EF%BC%88%E8%AB%8B%E5%B0%87%E5%88%86%E4%BA%AB%E9%80%A3%E7%B5%90%E8%B2%BC%E5%85%A5%E4%B8%8A%E6%96%B9%E7%B6%B2%E5%9D%80%E6%AC%84%E4%BD%8D%EF%BC%8C%E6%88%96%E7%9B%B4%E6%8E%A5%E9%BB%9E%E9%96%8B%E7%BE%A4%E7%B5%84%E4%B8%AD%E7%9A%84%E9%9B%A2%E7%B7%9A%E5%88%B7%E9%A1%8C%20.html%20%E6%AA%94%E6%A1%88%E7%B7%B4%E7%BF%92%EF%BC%89" target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-1.5 px-3.5 py-2.5 rounded-xl bg-[#06C755] hover:bg-[#05b34c] active:scale-95 text-white font-black text-xs sm:text-sm shadow transition cursor-pointer">
+          <a id="line-share-anchor" href="https://line.me/R/msg/text/" target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-1.5 px-3.5 py-2.5 rounded-xl bg-[#06C755] hover:bg-[#05b34c] active:scale-95 text-white font-black text-xs sm:text-sm shadow transition cursor-pointer">
             <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="currentColor">
               <path d="M19.365 9.863c.349 0 .63.285.63.631 0 .345-.281.63-.63.63H17.61v1.125h1.755c.349 0 .63.283.63.63 0 .344-.281.629-.63.629h-2.386c-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.63-.63h2.386c.346 0 .627.285.627.63 0 .349-.281.63-.63.63H17.61v1.125h1.755zm-3.855 3.016c0 .27-.174.51-.432.596-.064.021-.133.031-.199.031-.211 0-.391-.09-.51-.25l-2.443-3.317v2.94c0 .344-.279.629-.631.629-.346 0-.626-.285-.626-.629V8.108c0-.27.173-.51.43-.595.06-.023.136-.033.194-.033.195 0 .375.104.495.254l2.462 3.33V8.108c0-.345.282-.63.63-.63.345 0 .63.285.63.63v4.771zm-5.741 0c0 .344-.282.629-.631.629-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.63-.63.346 0 .628.285.628.63v4.771zm-2.466.629H4.917c-.345 0-.63-.285-.63-.629V8.108c0-.345.285-.63.63-.63.348 0 .63.285.63.63v4.141h1.756c.348 0 .629.283.629.63 0 .344-.282.629-.629.629M24 10.314C24 4.943 18.615.572 12 .572S0 4.943 0 10.314c0 4.811 4.27 8.842 10.035 9.608.391.082.923.258 1.058.59.12.301.079.766.038 1.08l-.164 1.02c-.045.301-.24 1.186 1.049.645 1.291-.539 6.916-4.078 9.436-6.975C23.176 14.393 24 12.458 24 10.314"></path>
             </svg>
@@ -360,7 +492,7 @@
   </div>
 
   <!-- 輕量浮動提示訊息 (Toast) -->
-  <div id="toast-banner" class="fixed bottom-6 left-1/2 -translate-x-1/2 z-50 hidden items-center gap-2 px-5 py-3 rounded-xl bg-olive-900 text-white font-bold text-xs sm:text-sm shadow-2xl border border-gold-500">
+  <div id="toast-banner" class="fixed bottom-6 left-1/2 -translate-x-1/2 z-50 hidden items-center gap-2 px-5 py-3 rounded-xl bg-olive-900 text-white font-bold text-xs sm:text-sm shadow-2xl border border-gold-500 max-w-[92vw]">
     <svg class="w-4 h-4 text-gold-400 shrink-0" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
       <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"></path>
     </svg>
@@ -376,7 +508,10 @@
 
   <script>
     /**
-     * 完整 100 題選擇題題庫（嚴格核對原始校正文字，第 5、32、49、97 題為三選一）
+     * 完整 100 題選擇題題庫
+     * 註：第 5、32、49、97 題為三選一；
+     * 第 14 題（原選項 A 與 B 皆為「40-50 公尺。」）與第 84 題（原選項 B、C、D 皆為「20 輛。」）
+     * 已設定 validOrigKeys 多組正解判定，且不論選項如何隨機洗牌皆能精準辨識！
      */
     const QUESTION_BANK = [
       { id: 1, answer: "C", question: "步兵最小之戰鬥單位，下列何者正確？【陸軍步兵連、排作戰教範】", options: { A: "步兵排。", B: "步兵組。", C: "步兵班。", D: "步兵連。" } },
@@ -392,7 +527,7 @@
       { id: 11, answer: "C", question: "連長開始其實質瞭解任務之動作為何？【陸軍步兵連、排作戰教範】", options: { A: "質疑。", B: "複誦。", C: "以上皆是。", D: "協調。" } },
       { id: 12, answer: "D", question: "機動作戰時，部隊任務編組應以何種因素考量，適時靈活調整任務編組，俾在決勝之時間地點，發揮優勢戰力？【陸軍步兵連、排作戰教範】", options: { A: "有利態勢。", B: "效能。", C: "敵情。", D: "狀況。" } },
       { id: 13, answer: "B", question: "任務編組考慮因素為何？【陸軍步兵連、排作戰教範】", options: { A: "敵情、天候、地形及可使用之兵力。", B: "任務、敵情、作戰地區特性、我軍狀況、指揮掌握。", C: "天候、地形及可使用之兵力。", D: "地形、可使用之兵力。" } },
-      { id: 14, answer: "B", question: "密集隊形為車輛車距需距多少公尺？【陸軍機械化步兵連作戰教範】", options: { A: "40-50 公尺。", B: "40-50 公尺。", C: "30-50 公尺。", D: "40-60 公尺。" } },
+      { id: 14, answer: "B", validOrigKeys: ["A", "B"], question: "密集隊形為車輛車距需距多少公尺？【陸軍機械化步兵連作戰教範】", options: { A: "40-50 公尺。", B: "40-50 公尺。", C: "30-50 公尺。", D: "40-60 公尺。" } },
       { id: 15, answer: "B", question: "日用輜重必要時可支援戰鬥輜重，以維持連之何種能力？【陸軍步兵連、排作戰教範】", options: { A: "後勤力。", B: "戰鬥持續力。", C: "打擊力。", D: "防禦力。" } },
       { id: 16, answer: "B", question: "連長受領任務起直至今作戰實施開始止，上、下級計畫整備時間分配為何？【陸軍步兵連、排作戰教範】", options: { A: "上級 2/3、下級 2/3。", B: "上級 1/3、下級 2/3。", C: "上級 1/4、下級 3/4。", D: "上級 1/9、下級 2/9。" } },
       { id: 17, answer: "A", question: "部隊機動需處置下列事項，何者正確？【陸軍步兵連、排作戰教範】", options: { A: "計畫偵察。", B: "偵察計畫。", C: "下達命令。", D: "調動部隊。" } },
@@ -462,7 +597,7 @@
       { id: 81, answer: "C", question: "機步連主要通信手段為何？【陸軍機械化步兵連作戰教範】", options: { A: "有線電。", B: "信記號。", C: "無線電。", D: "手臂記號。" } },
       { id: 82, answer: "C", question: "指揮關係分為哪幾類？【陸軍機械化步兵連作戰教範】", options: { A: "建制、編配、配屬及支援。", B: "建制、編配、配屬及鄰接友軍。", C: "建制、編配、配屬及作戰管制。", D: "建制、增援、直接支援及一般支援。" } },
       { id: 83, answer: "D", question: "連之行軍隊形，下列何者正確？【陸軍機械化步兵連作戰教範】", options: { A: "V 隊形。", B: "三角隊形。", C: "戰鬥隊形。", D: "滲透隊形。" } },
-      { id: 84, answer: "B", question: "密集隊形為車輛密度每公里多少輛？【陸軍機械化步兵連作戰教範】", options: { A: "10 輛。", B: "20 輛。", C: "20 輛。", D: "20 輛。" } },
+      { id: 84, answer: "B", validOrigKeys: ["B", "C", "D"], question: "密集隊形為車輛密度每公里多少輛？【陸軍機械化步兵連作戰教範】", options: { A: "10 輛。", B: "20 輛。", C: "20 輛。", D: "20 輛。" } },
       { id: 85, answer: "C", question: "行軍依速度區分何者正確。【陸軍機械化步兵連作戰教範】", options: { A: "戰術行軍。", B: "行政行軍。", C: "急行軍。", D: "戰鬥行軍。" } },
       { id: 86, answer: "D", question: "連可擔任上級之警戒部隊；其任務概可區分何者正確？【陸軍機械化步兵連作戰教範】", options: { A: "前哨。", B: "戰鬥搜索。", C: "戰鬥巡邏。", D: "後衛。" } },
       { id: 87, answer: "C", question: "攻擊基本方式何者為非？【陸軍機械化步兵連作戰教範】", options: { A: "包圍。", B: "迂迴。", C: "奇襲。", D: "正面。" } },
@@ -481,10 +616,15 @@
       { id: 100, answer: "C", question: "疏散隊形車輛間隔車距幾公尺？【陸軍機械化步兵連作戰教範】", options: { A: "40-50 公尺。", B: "40-50 公尺。", C: "80-100 公尺。", D: "40-60 公尺。" } }
     ];
 
+    // LocalStorage 儲存鍵名
+    const STORAGE_KEY_HISTORY = 'army_doctrine_mc_history_v2';
+    const STORAGE_KEY_WEIGHTS = 'army_doctrine_mc_weights_v2';
+
     // 應用程式全域狀態
     const state = {
-      mode: 'random30', // 'random30' | 'all100' | 'wrongRetry'
-      currentQuestions: [],
+      mode: 'random30', // 'random30' | 'all100' | 'custom' | 'wrongRetry'
+      customCount: 30,
+      currentQuestions: [], // 經過選項隨機洗牌後的題目物件陣列
       userAnswers: {},
       isSubmitted: false,
       reviewFilter: 'all',
@@ -494,19 +634,161 @@
     };
 
     /**
+     * 安全讀取 LocalStorage 資料
+     */
+    function loadHistoryRecords() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY_HISTORY);
+        const parsed = raw ? JSON.parse(raw) : [];
+        return Array.isArray(parsed) ? parsed : [];
+      } catch (e) {
+        return [];
+      }
+    }
+
+    function saveHistoryRecords(records) {
+      try {
+        localStorage.setItem(STORAGE_KEY_HISTORY, JSON.stringify(records));
+      } catch (e) {}
+    }
+
+    /**
+     * 讀取各題錯題累計統計 { [id]: { wrongCount: number, correctCount: number } }
+     */
+    function loadErrorStats() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY_WEIGHTS);
+        const parsed = raw ? JSON.parse(raw) : {};
+        return (parsed && typeof parsed === 'object') ? parsed : {};
+      } catch (e) {
+        return {};
+      }
+    }
+
+    function saveErrorStats(stats) {
+      try {
+        localStorage.setItem(STORAGE_KEY_WEIGHTS, JSON.stringify(stats));
+      } catch (e) {}
+    }
+
+    /**
+     * 計算單題抽考權重（基礎 1 分，每錯 1 次 +4 權重，答對 2 次僅緩慢遞減 1 權重，最低保持 1）
+     */
+    function getQuestionWeight(questionId, errorStats) {
+      const stat = errorStats[questionId];
+      if (!stat || !stat.wrongCount || stat.wrongCount <= 0) {
+        return 1;
+      }
+      const penaltyReduction = Math.floor((stat.correctCount || 0) / 2);
+      const effectiveErrors = Math.max(0.5, stat.wrongCount - penaltyReduction * 0.5);
+      return 1 + effectiveErrors * 4;
+    }
+
+    /**
+     * 不放回加權隨機抽樣 (Weighted Random Sampling Without Replacement)
+     * 讓曾經答錯的題目以顯著更高機率被抽中
+     */
+    function weightedRandomSample(pool, count) {
+      const errorStats = loadErrorStats();
+      const remaining = pool.map(function (q) {
+        return {
+          item: q,
+          weight: getQuestionWeight(q.id, errorStats)
+        };
+      });
+
+      const targetCount = Math.min(count, remaining.length);
+      const selected = [];
+
+      for (let i = 0; i < targetCount; i++) {
+        let totalWeight = 0;
+        for (let j = 0; j < remaining.length; j++) {
+          totalWeight += remaining[j].weight;
+        }
+
+        let r = Math.random() * totalWeight;
+        let chosenIndex = 0;
+        for (let j = 0; j < remaining.length; j++) {
+          r -= remaining[j].weight;
+          if (r <= 0) {
+            chosenIndex = j;
+            break;
+          }
+        }
+
+        selected.push(remaining[chosenIndex].item);
+        remaining.splice(chosenIndex, 1);
+      }
+
+      return selected;
+    }
+
+    /**
      * Fisher-Yates 洗牌演算法
      */
     function shuffleArray(list) {
-      const copy = [...list];
+      const copy = list.slice();
       for (let i = copy.length - 1; i > 0; i--) {
         const j = Math.floor(Math.random() * (i + 1));
-        [copy[i], copy[j]] = [copy[j], copy[i]];
+        const temp = copy[i];
+        copy[i] = copy[j];
+        copy[j] = temp;
       }
       return copy;
     }
 
     /**
-     * 格式化時間為 MM:SS
+     * 針對單題建立「選項隨機調換順序」後的題目實例
+     * 支援第 14 題（原 A、B 皆對）與第 84 題（原 B、C、D 皆對）的多組正解標記
+     */
+    function prepareShuffledQuestion(rawQ) {
+      const validOrigKeys = Array.isArray(rawQ.validOrigKeys) ? rawQ.validOrigKeys : [rawQ.answer];
+      const origEntries = Object.keys(rawQ.options).map(function (origKey) {
+        return {
+          origKey: origKey,
+          text: rawQ.options[origKey],
+          isCorrect: validOrigKeys.indexOf(origKey) !== -1
+        };
+      });
+
+      // 隨機打亂選項順序
+      const shuffledEntries = shuffleArray(origEntries);
+      const displayLetters = ['A', 'B', 'C', 'D'];
+      const newOptions = {};
+      const newValidAnswers = [];
+
+      shuffledEntries.forEach(function (entry, idx) {
+        const newKey = displayLetters[idx];
+        newOptions[newKey] = entry.text;
+        if (entry.isCorrect) {
+          newValidAnswers.push(newKey);
+        }
+      });
+
+      return {
+        id: rawQ.id,
+        question: rawQ.question,
+        options: newOptions,
+        validAnswers: newValidAnswers,
+        isMultiValid: newValidAnswers.length > 1
+      };
+    }
+
+    /**
+     * 格式化當前日期時間 YYYY/MM/DD HH:mm
+     */
+    function formatCurrentDateTime() {
+      const now = new Date();
+      const y = now.getFullYear();
+      const m = String(now.getMonth() + 1).padStart(2, '0');
+      const d = String(now.getDate()).padStart(2, '0');
+      const hh = String(now.getHours()).padStart(2, '0');
+      const mm = String(now.getMinutes()).padStart(2, '0');
+      return y + '/' + m + '/' + d + ' ' + hh + ':' + mm;
+    }
+
+    /**
+     * 格式化秒數為 MM:SS
      */
     function formatTime(totalSeconds) {
       const mins = Math.floor(totalSeconds / 60);
@@ -535,45 +817,90 @@
     }
 
     /**
+     * 更新頂部紀錄徽章與錯題加權狀態指示
+     */
+    function updateHeaderMetaBadges() {
+      const records = loadHistoryRecords();
+      const countBadge = document.getElementById('history-count-badge');
+      if (countBadge) {
+        countBadge.textContent = records.length;
+      }
+
+      const errorStats = loadErrorStats();
+      const hasAnyErrors = Object.keys(errorStats).some(function (id) {
+        return errorStats[id] && errorStats[id].wrongCount > 0;
+      });
+
+      const weightedBadge = document.getElementById('weighted-badge');
+      if (weightedBadge) {
+        if (hasAnyErrors && (state.mode === 'random30' || state.mode === 'custom')) {
+          weightedBadge.classList.remove('hidden');
+        } else {
+          weightedBadge.classList.add('hidden');
+        }
+      }
+    }
+
+    /**
      * 更新頂部模式切換按鈕視覺狀態
      */
     function updateModeButtonsUI() {
       const btn30 = document.getElementById('btn-mode-30');
       const btn100 = document.getElementById('btn-mode-100');
+      const btnCustom = document.getElementById('btn-mode-custom');
       const badge = document.getElementById('mode-badge');
 
+      const inactiveClass = 'px-2.5 sm:px-3 py-1.5 rounded-lg text-xs font-bold transition text-sand-200 hover:text-white cursor-pointer';
+      const activeClass = 'px-2.5 sm:px-3 py-1.5 rounded-lg text-xs font-extrabold transition bg-gold-500 text-olive-950 shadow cursor-pointer';
+
+      btn30.className = inactiveClass;
+      btn100.className = inactiveClass;
+      btnCustom.className = 'px-2.5 py-1.5 rounded-lg bg-olive-700 hover:bg-gold-500 text-white hover:text-olive-950 font-extrabold text-xs transition cursor-pointer whitespace-nowrap';
+
       if (state.mode === 'all100') {
-        btn100.className = 'px-2.5 sm:px-3 py-1.5 rounded-lg text-xs font-extrabold transition bg-gold-500 text-olive-950 shadow cursor-pointer';
-        btn30.className = 'px-2.5 sm:px-3 py-1.5 rounded-lg text-xs font-bold transition text-sand-200 hover:text-white cursor-pointer';
-        badge.textContent = '全題庫 100 題依序練習';
+        btn100.className = activeClass;
+        badge.textContent = '全題庫 100 題練習';
         badge.className = 'text-[11px] font-bold px-2 py-0.5 rounded bg-emerald-600/30 text-emerald-300 border border-emerald-500/40';
+      } else if (state.mode === 'custom') {
+        btnCustom.className = 'px-2.5 py-1.5 rounded-lg bg-gold-500 text-olive-950 font-black text-xs shadow transition cursor-pointer whitespace-nowrap';
+        badge.textContent = '客製隨機抽測 ' + state.currentQuestions.length + ' 題';
+        badge.className = 'text-[11px] font-bold px-2 py-0.5 rounded bg-gold-500/25 text-gold-400 border border-gold-500/50';
       } else if (state.mode === 'wrongRetry') {
-        btn30.className = 'px-2.5 sm:px-3 py-1.5 rounded-lg text-xs font-bold transition text-sand-200 hover:text-white cursor-pointer';
-        btn100.className = 'px-2.5 sm:px-3 py-1.5 rounded-lg text-xs font-bold transition text-sand-200 hover:text-white cursor-pointer';
         badge.textContent = '錯題強化重測 (' + state.currentQuestions.length + ' 題)';
         badge.className = 'text-[11px] font-bold px-2 py-0.5 rounded bg-rose-600/30 text-rose-300 border border-rose-500/40';
       } else {
-        btn30.className = 'px-2.5 sm:px-3 py-1.5 rounded-lg text-xs font-extrabold transition bg-gold-500 text-olive-950 shadow cursor-pointer';
-        btn100.className = 'px-2.5 sm:px-3 py-1.5 rounded-lg text-xs font-bold transition text-sand-200 hover:text-white cursor-pointer';
+        btn30.className = activeClass;
         badge.textContent = '隨機抽測 30 題';
         badge.className = 'text-[11px] font-bold px-2 py-0.5 rounded bg-olive-700 text-sand-100 border border-olive-600';
       }
+
+      updateHeaderMetaBadges();
     }
 
     /**
-     * 初始化測驗
+     * 初始化測驗（含錯題加權抽樣 + 每題選項 A/B/C/D 隨機洗牌）
      */
-    function initNewQuiz(targetMode, customPool) {
+    function initNewQuiz(targetMode, customPool, customNum) {
       state.mode = targetMode || 'random30';
+      let rawSelected = [];
 
       if (state.mode === 'wrongRetry' && Array.isArray(customPool) && customPool.length > 0) {
-        state.currentQuestions = shuffleArray(customPool);
+        rawSelected = shuffleArray(customPool);
       } else if (state.mode === 'all100') {
-        state.currentQuestions = QUESTION_BANK.slice();
+        rawSelected = QUESTION_BANK.slice();
+      } else if (state.mode === 'custom') {
+        const count = Math.max(1, Math.min(100, parseInt(customNum, 10) || 10));
+        state.customCount = count;
+        rawSelected = weightedRandomSample(QUESTION_BANK, count);
       } else {
         state.mode = 'random30';
-        state.currentQuestions = shuffleArray(QUESTION_BANK).slice(0, 30);
+        rawSelected = weightedRandomSample(QUESTION_BANK, 30);
       }
+
+      // 對每一道抽出的題目進行選項 A/B/C/D 隨機調換順序
+      state.currentQuestions = rawSelected.map(function (rawQ) {
+        return prepareShuffledQuestion(rawQ);
+      });
 
       state.userAnswers = {};
       state.isSubmitted = false;
@@ -601,7 +928,38 @@
     }
 
     /**
-     * 切換模式請求（若有未交卷作答紀錄則先確認）
+     * 客製化題數抽考啟動
+     */
+    function requestCustomCountQuiz() {
+      const inputEl = document.getElementById('custom-count-input');
+      const rawVal = parseInt(inputEl.value, 10);
+
+      if (isNaN(rawVal) || rawVal < 1 || rawVal > 100) {
+        showToast('請輸入 1 到 100 之間的有效題數！');
+        inputEl.focus();
+        return;
+      }
+
+      const answeredCount = Object.keys(state.userAnswers).length;
+      if (!state.isSubmitted && answeredCount > 0) {
+        openModal(
+          '確認啟動客製化抽測？',
+          '您目前正在作答中（已完成 <span class="font-bold text-olive-900">' + answeredCount + '</span> 題），開始「<span class="font-bold text-gold-600">客製隨機抽測 ' + rawVal + ' 題</span>」將會重置目前作答進度。',
+          '確定開始抽測',
+          function () {
+            closeModal();
+            initNewQuiz('custom', null, rawVal);
+            showToast('已為您加權隨機抽出 ' + rawVal + ' 題並打亂選項！');
+          }
+        );
+      } else {
+        initNewQuiz('custom', null, rawVal);
+        showToast('已為您加權隨機抽出 ' + rawVal + ' 題並打亂選項！');
+      }
+    }
+
+    /**
+     * 切換標準模式請求（若有未交卷作答紀錄則先確認）
      */
     function requestModeSwitch(nextMode) {
       if (state.mode === nextMode && !state.isSubmitted) return;
@@ -638,10 +996,18 @@
 
       const submitHintEl = document.getElementById('submit-hint');
       if (remaining > 0) {
-        submitHintEl.innerHTML = '尚有 <span class="text-gold-600 font-bold">' + remaining + '</span> 題未作答，交卷後系統將立即批改並顯示錯題解析。';
+        submitHintEl.innerHTML = '尚有 <span class="text-gold-600 font-bold">' + remaining + '</span> 題未作答，交卷後系統將自動記錄戰績並更新錯題加權。';
       } else {
         submitHintEl.innerHTML = '<span class="text-emerald-700 font-bold">全部 ' + total + ' 題皆已作答完成！</span>點擊右側按鈕立即交卷核對成績。';
       }
+    }
+
+    /**
+     * 判斷某題作答是否正確（支援單選與第 14、84 題多組正解）
+     */
+    function isQuestionAnsweredCorrectly(qObj, userChoice) {
+      if (!userChoice) return false;
+      return qObj.validAnswers.indexOf(userChoice) !== -1;
     }
 
     /**
@@ -669,7 +1035,7 @@
             btnClass += 'bg-sand-100 text-gray-600 border-sand-300 hover:border-olive-600 hover:text-olive-900';
           }
         } else {
-          if (userChoice === q.answer) {
+          if (isQuestionAnsweredCorrectly(q, userChoice)) {
             btnClass += 'bg-emerald-100 text-emerald-800 border-emerald-500 hover:bg-emerald-200';
           } else {
             btnClass += 'bg-rose-100 text-rose-800 border-rose-500 hover:bg-rose-200';
@@ -687,14 +1053,14 @@
     function scrollToQuestion(index) {
       if (state.isSubmitted && state.reviewFilter === 'wrong') {
         const q = state.currentQuestions[index];
-        if (state.userAnswers[index] === q.answer) {
+        if (isQuestionAnsweredCorrectly(q, state.userAnswers[index])) {
           setReviewFilter('all');
         }
       }
 
       const targetEl = document.getElementById('question-card-' + index);
       if (targetEl) {
-        const headerOffset = 115;
+        const headerOffset = 135;
         const elementPosition = targetEl.getBoundingClientRect().top;
         const offsetPosition = elementPosition + window.pageYOffset - headerOffset;
         window.scrollTo({
@@ -754,17 +1120,18 @@
     }
 
     /**
-     * 渲染題目列表（動態適應 3 選項或 4 選項題目）
+     * 渲染題目列表（動態適應洗牌後的選項、歷史錯題警示標籤、以及第 14/84 題多組正解解析）
      */
     function renderQuestions() {
       const container = document.getElementById('questions-container');
       container.innerHTML = '';
 
+      const errorStats = loadErrorStats();
       let visibleCount = 0;
 
       state.currentQuestions.forEach(function (q, idx) {
         const userChoice = state.userAnswers[idx];
-        const isCorrect = userChoice === q.answer;
+        const isCorrect = isQuestionAnsweredCorrectly(q, userChoice);
 
         if (state.isSubmitted && state.reviewFilter === 'wrong' && isCorrect) {
           return;
@@ -775,6 +1142,11 @@
         const sourceMatch = q.question.match(/(【.+?】)/);
         const sourceTag = sourceMatch ? sourceMatch[1] : '';
         const cleanQuestionText = q.question.replace(/(【.+?】)/, '').trim();
+
+        const pastErrCount = (errorStats[q.id] && errorStats[q.id].wrongCount) ? errorStats[q.id].wrongCount : 0;
+        const weakTagHtml = pastErrCount > 0
+          ? '<span class="px-2 py-0.5 rounded bg-rose-100 text-rose-800 border border-rose-300 font-bold text-[11px]">曾錯 ' + pastErrCount + ' 次 • 重點題</span>'
+          : '';
 
         let cardBorderClass = 'border-sand-300';
         let statusHtml = '';
@@ -817,7 +1189,7 @@
               '</button>'
             );
           } else {
-            const isAnswerKey = key === q.answer;
+            const isAnswerKey = q.validAnswers.indexOf(key) !== -1;
             const isUserKey = key === userChoice;
 
             let btnClass = 'w-full text-left p-3.5 sm:p-4 rounded-xl border-2 flex items-center justify-between gap-3 ';
@@ -827,7 +1199,13 @@
             if (isAnswerKey) {
               btnClass += 'border-emerald-500 bg-emerald-50 text-emerald-950 shadow-xs';
               circleClass += 'bg-emerald-600 text-white';
-              badgeRight = '<span class="text-xs font-black px-2.5 py-1 rounded-md bg-emerald-600 text-white shrink-0">正確答案</span>';
+              if (isUserKey && q.isMultiValid) {
+                badgeRight = '<span class="text-xs font-black px-2.5 py-1 rounded-md bg-emerald-700 text-white shrink-0">您的選擇 • 正確</span>';
+              } else if (q.isMultiValid) {
+                badgeRight = '<span class="text-xs font-black px-2.5 py-1 rounded-md bg-emerald-600 text-white shrink-0">同文正解</span>';
+              } else {
+                badgeRight = '<span class="text-xs font-black px-2.5 py-1 rounded-md bg-emerald-600 text-white shrink-0">正確答案</span>';
+              }
             } else if (isUserKey && !isAnswerKey) {
               btnClass += 'border-rose-500 bg-rose-50 text-rose-950';
               circleClass += 'bg-rose-600 text-white';
@@ -852,11 +1230,14 @@
         let reviewFooterHtml = '';
         if (state.isSubmitted) {
           const userLabel = userChoice ? '(' + userChoice + ') ' + q.options[userChoice] : '未作答';
-          const correctLabel = '(' + q.answer + ') ' + q.options[q.answer];
+          const correctKeysJoined = q.validAnswers.join(' 或 ');
+          const sampleCorrectText = q.options[q.validAnswers[0]];
+          const multiNote = q.isMultiValid ? ' <span class="text-xs text-emerald-800 bg-emerald-200/70 px-1.5 py-0.5 rounded font-bold">原題庫重複選項皆判定為正確</span>' : '';
+
           reviewFooterHtml =
             '<div class="mt-4 pt-3.5 border-t border-sand-200 flex flex-col sm:flex-row sm:items-center justify-between gap-2 text-xs sm:text-sm bg-sand-100 rounded-xl p-3">' +
             '<div><span class="text-gray-500 font-medium">您的選擇：</span><span class="font-bold ' + (isCorrect ? 'text-emerald-700' : 'text-rose-700') + '">' + userLabel + '</span></div>' +
-            '<div><span class="text-gray-500 font-medium">正確答案：</span><span class="font-bold text-emerald-700">' + correctLabel + '</span></div>' +
+            '<div><span class="text-gray-500 font-medium">正確答案：</span><span class="font-bold text-emerald-700">(' + correctKeysJoined + ') ' + sampleCorrectText + '</span>' + multiNote + '</div>' +
             '</div>';
         }
 
@@ -868,6 +1249,7 @@
           '<div class="flex items-center gap-2 flex-wrap">' +
           '<span class="px-2.5 py-1 rounded-lg bg-olive-800 text-gold-400 font-black text-xs sm:text-sm">第 ' + (idx + 1) + ' 題</span>' +
           '<span class="px-2.5 py-1 rounded-lg bg-sand-100 text-olive-900 border border-sand-300 font-bold text-xs">原題庫第 ' + q.id + ' 題</span>' +
+          weakTagHtml +
           (sourceTag ? '<span class="text-xs text-olive-600 font-bold">' + sourceTag + '</span>' : '') +
           '</div>' +
           statusHtml +
@@ -913,7 +1295,17 @@
     }
 
     /**
-     * 執行批改與成績結算
+     * 取得目前模式名稱
+     */
+    function getCurrentModeLabel() {
+      if (state.mode === 'all100') return '全題庫 100 題練習';
+      if (state.mode === 'custom') return '客製隨機抽測 ' + state.currentQuestions.length + ' 題';
+      if (state.mode === 'wrongRetry') return '錯題強化重測 (' + state.currentQuestions.length + ' 題)';
+      return '隨機抽測 30 題';
+    }
+
+    /**
+     * 執行批改、更新錯題加權、並寫入測驗歷史紀錄
      */
     function gradeQuiz() {
       state.isSubmitted = true;
@@ -922,27 +1314,65 @@
       const total = state.currentQuestions.length;
       let correctCount = 0;
       const wrongOriginalIds = [];
+      const wrongIdNumbers = [];
+      const errorStats = loadErrorStats();
 
       state.currentQuestions.forEach(function (q, idx) {
-        if (state.userAnswers[idx] === q.answer) {
+        const isCorrect = isQuestionAnsweredCorrectly(q, state.userAnswers[idx]);
+        if (!errorStats[q.id]) {
+          errorStats[q.id] = { wrongCount: 0, correctCount: 0 };
+        }
+
+        if (isCorrect) {
           correctCount++;
+          errorStats[q.id].correctCount = (errorStats[q.id].correctCount || 0) + 1;
         } else {
           wrongOriginalIds.push('第 ' + q.id + ' 題');
+          wrongIdNumbers.push(q.id);
+          errorStats[q.id].wrongCount = (errorStats[q.id].wrongCount || 0) + 1;
         }
       });
+
+      // 儲存更新後的錯題權重統計
+      saveErrorStats(errorStats);
 
       const wrongCount = total - correctCount;
       const score = Math.round((correctCount / total) * 100);
       const timeUsedStr = formatTime(state.elapsedSeconds);
+      const timestampStr = formatCurrentDateTime();
+      const modeName = getCurrentModeLabel();
 
       state.lastResultSummary = {
+        timestamp: timestampStr,
+        modeName: modeName,
         score: score,
         correctCount: correctCount,
         wrongCount: wrongCount,
         total: total,
         timeUsedStr: timeUsedStr,
-        wrongOriginalIds: wrongOriginalIds
+        wrongOriginalIds: wrongOriginalIds,
+        wrongIdNumbers: wrongIdNumbers
       };
+
+      // 將本次測驗戰績寫入 LocalStorage 歷史紀錄
+      const historyRecords = loadHistoryRecords();
+      historyRecords.unshift({
+        id: Date.now(),
+        timestamp: timestampStr,
+        modeName: modeName,
+        score: score,
+        correctCount: correctCount,
+        wrongCount: wrongCount,
+        total: total,
+        timeUsed: timeUsedStr,
+        wrongIds: wrongIdNumbers
+      });
+      // 最多保留最近 100 筆戰績
+      if (historyRecords.length > 100) {
+        historyRecords.length = 100;
+      }
+      saveHistoryRecords(historyRecords);
+      updateHeaderMetaBadges();
 
       document.getElementById('result-score').textContent = score;
       document.getElementById('result-correct').textContent = correctCount;
@@ -966,11 +1396,11 @@
       } else if (score >= 60) {
         verdictEl.textContent = '基礎尚可，仍須強化精進';
         verdictEl.className = 'text-2xl sm:text-3xl font-black text-amber-300 tracking-tight';
-        subtitleEl.textContent = '部分教範細節容易混淆，建議使用「只看錯題 / 未答」功能加強記憶。';
+        subtitleEl.textContent = '本次答錯的題目已自動提高後續抽考機率，建議先使用「只看錯題 / 未答」檢討。';
       } else {
         verdictEl.textContent = '尚未達標，請加強準則研讀';
         verdictEl.className = 'text-2xl sm:text-3xl font-black text-rose-400 tracking-tight';
-        subtitleEl.textContent = '建議立即點擊「針對本次錯題重測」，逐題釐清教範觀念！';
+        subtitleEl.textContent = '本次錯題已列入高頻加權題庫，建議立即點擊「針對本次錯題重測」！';
       }
 
       const retryWrongBtn = document.getElementById('retry-wrong-btn');
@@ -1016,34 +1446,229 @@
     }
 
     /**
-     * 針對本次錯題發起重測
+     * 針對本次錯題發起重測（從原始 QUESTION_BANK 撈出並重新洗牌選項）
      */
     function startWrongQuestionsQuiz() {
-      const wrongPool = state.currentQuestions.filter(function (q, idx) {
-        return state.userAnswers[idx] !== q.answer;
+      const wrongIds = [];
+      state.currentQuestions.forEach(function (q, idx) {
+        if (!isQuestionAnsweredCorrectly(q, state.userAnswers[idx])) {
+          wrongIds.push(q.id);
+        }
       });
-      if (wrongPool.length === 0) return;
+      if (wrongIds.length === 0) return;
+
+      const wrongPool = QUESTION_BANK.filter(function (rawQ) {
+        return wrongIds.indexOf(rawQ.id) !== -1;
+      });
       initNewQuiz('wrongRetry', wrongPool);
     }
 
     /**
-     * 重新抽題確認
+     * 針對特定原題庫題號陣列發起錯題重測（供測驗紀錄視窗呼叫）
+     */
+    function startQuizByOriginalIds(idList) {
+      if (!Array.isArray(idList) || idList.length === 0) return;
+      const pool = QUESTION_BANK.filter(function (rawQ) {
+        return idList.indexOf(rawQ.id) !== -1;
+      });
+      if (pool.length === 0) return;
+      closeHistoryModal();
+      initNewQuiz('wrongRetry', pool);
+      showToast('已載入 ' + pool.length + ' 題錯題進行強化重測！');
+    }
+
+    /**
+     * 一鍵重測所有歷史錯題
+     */
+    function startAllHistoricalWeakQuiz() {
+      const errorStats = loadErrorStats();
+      const weakIds = Object.keys(errorStats)
+        .map(function (k) { return parseInt(k, 10); })
+        .filter(function (id) { return errorStats[id] && errorStats[id].wrongCount > 0; });
+
+      if (weakIds.length === 0) {
+        showToast('目前沒有任何歷史錯題紀錄！');
+        return;
+      }
+      startQuizByOriginalIds(weakIds);
+    }
+
+    /**
+     * 開啟測驗紀錄與錯題分析視窗
+     */
+    function openHistoryModal() {
+      const records = loadHistoryRecords();
+      const errorStats = loadErrorStats();
+
+      // 1. 計算總體統計指標
+      const attempts = records.length;
+      document.getElementById('hist-stat-attempts').textContent = attempts + ' 次';
+
+      if (attempts > 0) {
+        let sumScore = 0;
+        let maxScore = 0;
+        records.forEach(function (rec) {
+          sumScore += rec.score;
+          if (rec.score > maxScore) maxScore = rec.score;
+        });
+        document.getElementById('hist-stat-avg').textContent = Math.round(sumScore / attempts) + ' 分';
+        document.getElementById('hist-stat-best').textContent = maxScore + ' 分';
+      } else {
+        document.getElementById('hist-stat-avg').textContent = '-- 分';
+        document.getElementById('hist-stat-best').textContent = '-- 分';
+      }
+
+      // 2. 整理高頻錯題排行
+      const weakEntries = [];
+      Object.keys(errorStats).forEach(function (idStr) {
+        const idNum = parseInt(idStr, 10);
+        const st = errorStats[idStr];
+        if (st && st.wrongCount > 0) {
+          const rawQ = QUESTION_BANK.find(function (item) { return item.id === idNum; });
+          if (rawQ) {
+            weakEntries.push({
+              id: idNum,
+              wrongCount: st.wrongCount,
+              weight: getQuestionWeight(idNum, errorStats).toFixed(1),
+              questionText: rawQ.question.replace(/(【.+?】)/, '').trim()
+            });
+          }
+        }
+      });
+
+      weakEntries.sort(function (a, b) {
+        return b.wrongCount - a.wrongCount || a.id - b.id;
+      });
+
+      document.getElementById('hist-stat-weak').textContent = weakEntries.length + ' 題';
+
+      const freqBox = document.getElementById('frequent-errors-box');
+      const freqListEl = document.getElementById('frequent-errors-list');
+
+      if (weakEntries.length > 0) {
+        freqBox.classList.remove('hidden');
+        freqListEl.innerHTML = weakEntries.map(function (item) {
+          return (
+            '<div class="flex items-center justify-between gap-2 bg-white border border-rose-200 rounded-lg px-3 py-2 text-xs">' +
+            '<div class="min-w-0 flex-1">' +
+            '<span class="font-black text-olive-900 mr-1.5">原題庫第 ' + item.id + ' 題</span>' +
+            '<span class="text-gray-700 truncate inline-block align-bottom max-w-[65%]">' + item.questionText + '</span>' +
+            '</div>' +
+            '<div class="flex items-center gap-1.5 shrink-0">' +
+            '<span class="px-2 py-0.5 rounded bg-rose-100 text-rose-800 font-black">錯 ' + item.wrongCount + ' 次</span>' +
+            '<span class="px-2 py-0.5 rounded bg-amber-100 text-amber-800 font-bold hidden sm:inline">權重 ' + item.weight + 'x</span>' +
+            '</div>' +
+            '</div>'
+          );
+        }).join('');
+      } else {
+        freqBox.classList.add('hidden');
+        freqListEl.innerHTML = '';
+      }
+
+      // 3. 渲染歷次測驗紀錄列表
+      const recordsListEl = document.getElementById('history-records-list');
+      if (records.length === 0) {
+        recordsListEl.innerHTML =
+          '<div class="rounded-xl bg-sand-50 border border-sand-300 p-8 text-center text-sm text-gray-500">' +
+          '尚無任何測驗紀錄，完成測驗並交卷後，系統會自動在此記錄時間、分數與錯題明細！' +
+          '</div>';
+      } else {
+        recordsListEl.innerHTML = records.map(function (rec, index) {
+          const scoreColor = rec.score >= 80
+            ? 'text-emerald-700 bg-emerald-50 border-emerald-300'
+            : rec.score >= 60
+              ? 'text-amber-700 bg-amber-50 border-amber-300'
+              : 'text-rose-700 bg-rose-50 border-rose-300';
+
+          const wrongIds = Array.isArray(rec.wrongIds) ? rec.wrongIds : [];
+          const wrongText = wrongIds.length > 0
+            ? '錯題（原題庫）：' + wrongIds.map(function (n) { return '第 ' + n + ' 題'; }).join('、')
+            : '全數答對，無錯題！';
+
+          const retryBtnHtml = wrongIds.length > 0
+            ? '<button type="button" onclick="startQuizByOriginalIds([' + wrongIds.join(',') + '])" class="px-2.5 py-1 rounded-lg bg-rose-600 hover:bg-rose-500 text-white font-bold text-[11px] shrink-0 transition cursor-pointer">重測這 ' + wrongIds.length + ' 題</button>'
+            : '';
+
+          return (
+            '<div class="rounded-xl bg-sand-50 border border-sand-300 p-3.5 space-y-2">' +
+            '<div class="flex flex-wrap items-center justify-between gap-2">' +
+            '<div class="flex items-center gap-2 flex-wrap">' +
+            '<span class="px-2 py-0.5 rounded bg-olive-800 text-gold-400 font-mono text-xs font-bold">#' + (records.length - index) + '</span>' +
+            '<span class="text-xs font-bold text-gray-700">' + rec.timestamp + '</span>' +
+            '<span class="text-xs font-bold px-2 py-0.5 rounded bg-white border border-sand-300 text-olive-900">' + rec.modeName + '</span>' +
+            '</div>' +
+            '<div class="flex items-center gap-2">' +
+            '<span class="text-xs text-gray-500 font-mono">耗時 ' + rec.timeUsed + '</span>' +
+            '<span class="px-2.5 py-0.5 rounded-lg border font-black text-sm ' + scoreColor + '">' + rec.score + ' 分</span>' +
+            '</div>' +
+            '</div>' +
+            '<div class="flex items-start justify-between gap-2 pt-1 border-t border-sand-200">' +
+            '<p class="text-xs leading-relaxed ' + (wrongIds.length > 0 ? 'text-rose-800 font-medium' : 'text-emerald-700 font-bold') + '">' +
+            '答對 ' + rec.correctCount + ' / ' + rec.total + ' 題 • ' + wrongText +
+            '</p>' +
+            retryBtnHtml +
+            '</div>' +
+            '</div>'
+          );
+        }).join('');
+      }
+
+      const modal = document.getElementById('history-modal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+
+    function closeHistoryModal() {
+      const modal = document.getElementById('history-modal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+
+    /**
+     * 清除全部測驗紀錄與錯題權重
+     */
+    function confirmClearHistory() {
+      openModal(
+        '確認清除全部測驗紀錄？',
+        '此動作將會刪除所有歷次測驗戰績與錯題加權統計資料（無法復原），確定要清除嗎？',
+        '確定全部清除',
+        function () {
+          closeModal();
+          saveHistoryRecords([]);
+          saveErrorStats({});
+          updateHeaderMetaBadges();
+          openHistoryModal();
+          renderQuestions();
+          showToast('已清除全部測驗紀錄與錯題權重！');
+        }
+      );
+    }
+
+    /**
+     * 重新抽題 / 重新洗牌確認
      */
     function confirmRestartQuiz() {
       const answeredCount = Object.keys(state.userAnswers).length;
-      const restartTarget = state.mode === 'all100' ? 'all100' : 'random30';
+      const restartTarget = state.mode === 'all100'
+        ? 'all100'
+        : state.mode === 'custom'
+          ? 'custom'
+          : 'random30';
+
       if (!state.isSubmitted && answeredCount > 0) {
         openModal(
-          '確認重新開始測驗？',
-          '您目前正在作答中（已完成 <span class="font-bold text-olive-900">' + answeredCount + '</span> 題），重新開始將會清空目前作答進度。',
+          '確認重新抽題並洗牌？',
+          '您目前正在作答中（已完成 <span class="font-bold text-olive-900">' + answeredCount + '</span> 題），重新開始將會清空目前進度並重新隨機排列選項。',
           '確定重新開始',
           function () {
             closeModal();
-            initNewQuiz(restartTarget);
+            initNewQuiz(restartTarget, null, state.customCount);
           }
         );
       } else {
-        initNewQuiz(restartTarget);
+        initNewQuiz(restartTarget, null, state.customCount);
+        showToast('已重新抽取題目並打亂 A/B/C/D 選項順序！');
       }
     }
 
@@ -1077,7 +1702,7 @@
     function updateShareInvitePreview() {
       const urlInput = document.getElementById('share-url-input');
       const customUrl = urlInput ? urlInput.value.trim() : detectPageUrl();
-      const baseText = '【陸軍步兵訓練指揮部｜士官長正規班「兵科準則」線上刷題】收錄完整 100 題選擇題庫，支援隨機抽測 30 題與交卷自動批改！同袍們一起來練題吧：';
+      const baseText = '【陸軍步兵訓練指揮部｜士官長正規班「兵科準則」線上刷題】收錄完整 100 題選擇題庫，支援錯題加權抽考、選項隨機洗牌與測驗戰績紀錄！同袍們一起來練題吧：';
       const fullInvite = customUrl
         ? baseText + '\n' + customUrl
         : baseText + '\n（請將分享連結貼入上方網址欄位，或直接點開群組中的離線刷題 .html 檔案練習）';
@@ -1167,11 +1792,6 @@
     function copyScoreReport() {
       if (!state.lastResultSummary) return;
       const summary = state.lastResultSummary;
-      const modeName = state.mode === 'all100'
-        ? '全題庫 100 題練習'
-        : state.mode === 'wrongRetry'
-          ? '錯題強化重測'
-          : '隨機抽測 30 題';
 
       const wrongLine = summary.wrongOriginalIds.length > 0
         ? '待加強原題庫題號：' + summary.wrongOriginalIds.join('、')
@@ -1183,7 +1803,8 @@
 
       const reportText =
         '【陸軍步兵訓練指揮部｜士官長正規班「兵科準則」測驗戰報】\n' +
-        '測驗模式：' + modeName + '\n' +
+        '測驗時間：' + summary.timestamp + '\n' +
+        '測驗模式：' + summary.modeName + '\n' +
         '測驗成績：' + summary.score + ' 分（答對 ' + summary.correctCount + ' / ' + summary.total + ' 題，錯/未答 ' + summary.wrongCount + ' 題）\n' +
         '測驗耗時：' + summary.timeUsedStr + '\n' +
         wrongLine +
@@ -1193,36 +1814,27 @@
     }
 
     /**
-     * 安全產生乾淨的離線單檔 HTML 內容（無任何嵌套結束腳本標籤字面量）
+     * 安全產生乾淨的離線單檔 HTML 內容
      */
     function buildCleanOfflineHtml() {
       const clonedRoot = document.documentElement.cloneNode(true);
-      const shareModal = clonedRoot.querySelector('#share-modal');
-      const customModal = clonedRoot.querySelector('#custom-modal');
-      const toastBanner = clonedRoot.querySelector('#toast-banner');
+      const modalIds = ['#share-modal', '#custom-modal', '#history-modal', '#toast-banner'];
+      modalIds.forEach(function (sel) {
+        const el = clonedRoot.querySelector(sel);
+        if (el) {
+          el.classList.add('hidden');
+          el.classList.remove('flex');
+        }
+      });
       const resultDash = clonedRoot.querySelector('#result-dashboard');
-
-      if (shareModal) {
-        shareModal.classList.add('hidden');
-        shareModal.classList.remove('flex');
-      }
-      if (customModal) {
-        customModal.classList.add('hidden');
-        customModal.classList.remove('flex');
-      }
-      if (toastBanner) {
-        toastBanner.classList.add('hidden');
-        toastBanner.classList.remove('flex');
-      }
       if (resultDash) {
         resultDash.classList.add('hidden');
       }
-
       return '<!DOCTYPE html>\n' + clonedRoot.outerHTML;
     }
 
     /**
-     * 下載離線網頁檔 (.html)（支援 Blob 與備用 Data URI 下載）
+     * 下載離線網頁檔 (.html)
      */
     function downloadOfflineHtml(method) {
       const fileName = '士官長正規班_兵科準則100題刷題.html';
@@ -1310,8 +1922,9 @@
 
     // 網頁載入完成後立即啟動第一輪 30 題隨機抽測
     window.onload = function () {
+      updateHeaderMetaBadges();
       initNewQuiz('random30');
     };
   </script>
-
-</body></html>
+</body>
+</html>
